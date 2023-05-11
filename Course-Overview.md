@@ -15,7 +15,7 @@
    arrays, maps; indexing, slicing, ranging
 8. Miscellaneous:
    1. event handlers `on`
-   2. printf, sprintf; `\"`, `\n`, `\t`
+   2. `\"`, `\n`, `\t`; `printf`, `sprintf`, `%%`; 
    3. standard library: math, rand, string, advanced drawing
    4. errors `err` (eg failed str2num)
    5. `any`, reflection, type assertions
