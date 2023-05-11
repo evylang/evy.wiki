@@ -2,6 +2,7 @@
 
 1. Sequential Instruction Execution  
     `print`; `rect`, `circle`, `line`, `move`, `color`
+     [Print](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-print) | [Drawing](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-drawing)
 2. Variables and types  
     `num`, `string`, `bool`, Declaration (typed, inferred). `read`
 3. Flow control  
