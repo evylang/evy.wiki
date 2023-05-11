@@ -1,0 +1,84 @@
+## Q1
+
+Which drawing does this program create?
+
+```evy
+color "red"
+move 50 50
+circle 20
+```
+
+Chose one correct answer:
+
+- [ ]  A:  
+  ![reddot-a](https://github.com/foxygoat/evy/assets/1596871/f474edcf-7e03-44e6-8c1e-54f58c993622)
+- [ ]  B:  
+  ![reddot-b](https://github.com/foxygoat/evy/assets/1596871/ee4fa2fa-eb4a-436c-8592-879cfffe4109)
+- [ ]  C:  
+  ![reddot-c](https://github.com/foxygoat/evy/assets/1596871/2095c030-f518-4ccd-904a-a1284a339586)
+- [ ]  D:  
+  ![reddot-d](https://github.com/foxygoat/evy/assets/1596871/e07a8e13-cd46-44e6-b862-72f678f466e3)
+- [ ]  E:  
+  ![reddot-e](https://github.com/foxygoat/evy/assets/1596871/3f35f2cb-8861-416f-8747-ccc092914645)
+
+<details>
+  <summary>Solution</summary>
+  D
+</details>
+
+## Q2
+
+What does this program output?
+
+```evy
+clear "blue"
+color "red"
+move 50 50
+rect 20 20
+```
+
+Chose one correct answer:
+
+- [ ]  A:  
+  ![red-rect-a](https://github.com/foxygoat/evy/assets/1596871/c8dc0c5f-be56-4487-bc5e-069d05f066df)
+- [ ]  B:  
+  ![red-rect-b](https://github.com/foxygoat/evy/assets/1596871/59ad8f42-bd95-4213-ab36-e4f20f8245e0)
+- [ ]  C:  
+  ![red-rect-c](https://github.com/foxygoat/evy/assets/1596871/e61e477b-8852-4a0d-9e90-67c3f4af63da)
+- [ ]  D:  
+  ![red-rect-d](https://github.com/foxygoat/evy/assets/1596871/98006702-9070-47f4-b0ae-2ab0a1fd4104)
+
+<details>
+  <summary>Solution</summary>
+  C
+</details>
+
+## Q3
+
+What does this program output?
+
+```evy
+clear "green"
+color "white"
+width 4
+move 80 20
+line 80 80
+line 20 20
+line 20 80
+```
+
+Chose one correct answer:
+
+- [ ]  A:  
+  ![lines-a](https://github.com/foxygoat/evy/assets/1596871/bcd584d9-95b3-4796-8087-a05c05a013de)
+- [ ]  B:  
+  ![lines-b](https://github.com/foxygoat/evy/assets/1596871/1540f2b1-61d2-46c5-9f8a-aa2809fbd7a3)
+- [ ]  C:  
+  ![lines-c](https://github.com/foxygoat/evy/assets/1596871/6f565621-f5c3-459d-b824-ff78a5b8bff5)
+- [ ]  D:  
+  ![lines-d](https://github.com/foxygoat/evy/assets/1596871/ece6bcf8-4fbe-424c-9cc7-b5f82fb4fb43)
+
+<details>
+  <summary>Solution</summary>
+  D
+</details>
