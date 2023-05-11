@@ -5,7 +5,7 @@
 3. Flow control  
     `while`, `if`, `for`
 4. Operators
-   1. `num` arithmetic: +, -, *, /, %
+   1. `num` arithmetic: `+`, `-`, `*`, `/`, `%`
    2. `string` concatenation, indexing, slicing
    3. `bool`: `and` `or` `!`
    4. comparison `==` `<=` `>=` `<` `>` `!=` (num & string)
