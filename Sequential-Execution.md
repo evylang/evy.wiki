@@ -277,7 +277,7 @@ Enter output:
   <summary>Solution</summary>
 
 ```
-say 'hello' twice.
+Say 'hello' twice.
 ```
 </details>
 
