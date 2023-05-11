@@ -1,4 +1,4 @@
-# Sequential-Execution
+### Sequential-Execution
 
-- [Print](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-print)
-- [Drawing](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-drawing)
+1. [Print](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-print)
+2. [Drawing](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-drawing)
