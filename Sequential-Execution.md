@@ -260,50 +260,6 @@ Chose two correct answer:
   B,D
 </details>
 
-## Q4.b
-
-Which program creates the following output?
-
-```
-  *
- * *
-* * *
-```
-
-Chose two correct answer:
-
-- [ ] A:
-
-    ```
-    print "*"
-    print "* *"
-    print "* * *"
-    ```
-- [ ] B:
-
-    ```
-    print "  *"
-    print " * *"
-    print "* * *"
-    ```
-- [ ] C:
-
-    ```
-    print "  *" " * *" "* * *"
-    ```
-- [ ] D:
-
-    ```
-    print "  *"
-    print " *" "*"
-    print "*" "*" "*"
-    ```
-
-<details>
-  <summary>Solution</summary>
-  B,D
-</details>
-
 ## Q5.a
 
 What does this program output
@@ -318,7 +274,7 @@ Enter output:
 ```
 
 <details>
-  <summary>Sample solution</summary>
+  <summary>Solution</summary>
 
 ```
 say 'hello' twice.
@@ -340,7 +296,7 @@ Enter output:
 ```
 
 <details>
-  <summary>Sample solution</summary>
+  <summary>Solution</summary>
 
 ```
 Say 'bye'.
@@ -395,6 +351,7 @@ print "c d"
 print "e F"
 ```
 </details>
+
 ## Q7
 
 Write a program that prints
