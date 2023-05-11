@@ -50,7 +50,7 @@ Chose one correct answer:
 
 <details>
   <summary>Solution</summary>
-  C
+  B
 </details>
 
 ## Q3
@@ -80,5 +80,5 @@ Chose one correct answer:
 
 <details>
   <summary>Solution</summary>
-  D
+  C
 </details>
