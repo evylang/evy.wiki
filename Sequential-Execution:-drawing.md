@@ -119,8 +119,7 @@ Chose one correct answer:
 
 ## Q5
 
-A program creates the following drawing:  
-![star](https://github.com/foxygoat/evy/assets/1596871/6039ae2b-4f5c-4273-9956-2a047a3e0d89)
+Consider the following program:
 
 ```evy
 color "gold"
@@ -158,8 +157,10 @@ line 50 40
 
 color "brown"
 ```
+It creates the following drawing:  
+![star](https://github.com/foxygoat/evy/assets/1596871/6039ae2b-4f5c-4273-9956-2a047a3e0d89)
 
-The last two lines of the program got lost.
+The last two lines of the program got lost.  
 Choose two correct ways to complete the program
 
 - [ ]  A:  
