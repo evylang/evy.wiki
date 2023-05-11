@@ -312,14 +312,14 @@ Write a program that prints
 ```
 
 Enter code:
-```
+```evy
 
 ```
 
 <details>
   <summary>Sample solution</summary>
 
-```
+```evy
 print "1 2 3"
 print "4 5 6"
 ```
@@ -329,21 +329,21 @@ print "4 5 6"
 
 Write a program that prints
 
-```
+```evy
 a b
 c d
 e F
 ```
 
 Enter code:
-```
+```evy
 
 ```
 
 <details>
   <summary>Sample solution</summary>
 
-```
+```evy
 print "a b"
 print "c d"
 print "e F"
@@ -360,14 +360,14 @@ print 4 5 6
 ```
 
 Enter code:
-```
+```evy
 
 ```
 
 <details>
   <summary>Sample solution</summary>
 
-```
+```evy
 print "print 1 2 3"
 print "print 4 5 6"
 ```
