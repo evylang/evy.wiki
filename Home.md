@@ -13,6 +13,7 @@
    2. `string` concatenation, indexing, slicing
    3. `bool`: `and` `or` `!`
    4. comparison `==` `<=` `>=` `<` `>` `!=` (num & string)
+   5. operator precedence
 5. Factoring code  
    `func`, parameters, arguments, return type and value  
 7. Structuring data  
