@@ -260,10 +260,164 @@ Chose two correct answer:
   B,D
 </details>
 
-TODO:
+## Q4.b
 
-which program creates this output.
+Which program creates the following output?
+
+```
+  *
+ * *
+* * *
+```
+
+Chose two correct answer:
+
+- [ ] A:
+
+    ```
+    print "*"
+    print "* *"
+    print "* * *"
+    ```
+- [ ] B:
+
+    ```
+    print "  *"
+    print " * *"
+    print "* * *"
+    ```
+- [ ] C:
+
+    ```
+    print "  *" " * *" "* * *"
+    ```
+- [ ] D:
+
+    ```
+    print "  *"
+    print " *" "*"
+    print "*" "*" "*"
+    ```
+
+<details>
+  <summary>Solution</summary>
+  B,D
+</details>
+
+## Q5.a
+
+What does this program output
+
+```
+print "Say 'hello'" "twice."
+```
+
+Enter output:
+```
+
+```
+
+<details>
+  <summary>Sample solution</summary>
+
+```
+say 'hello' twice.
+```
+</details>
+
+## Q5.b
+
+What does this program output
+
+```
+print "Say 'bye'."
+print "Then leave."
+```
+
+Enter output:
+```
+
+```
+
+<details>
+  <summary>Sample solution</summary>
+
+```
+Say 'bye'.
+Then leave.
+```
+</details>
+
+## Q6.a
+
+Write a program that prints
+
+```
+1 2 3
+4 5 6
+```
+
+Enter code:
+```
+
+```
+
+<details>
+  <summary>Sample solution</summary>
+
+```
+print "1 2 3"
+print "4 5 6"
+```
+</details>
+
+## Q6.b
+
+Write a program that prints
+
+```
+a b
+c d
+e F
+```
+
+Enter code:
+```
+
+```
+
+<details>
+  <summary>Sample solution</summary>
+
+```
+print "a b"
+print "c d"
+print "e F"
+```
+</details>
+## Q7
+
+Write a program that prints
+
+```
+print 1 2 3
+print 4 5 6
+```
+
+Enter code:
+```
+
+```
+
+<details>
+  <summary>Sample solution</summary>
+
+```
+print "print 1 2 3"
+print "print 4 5 6"
+```
+</details>
+
 what is the output of this program
-write a program that creates this output.
 
 # Draw
