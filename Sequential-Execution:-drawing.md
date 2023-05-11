@@ -116,37 +116,3 @@ Chose one correct answer:
   <summary>Solution</summary>
   A
 </details>
-
-## Q4
-
-What does this program output?
-
-```evy
-clear "black"
-width 4
-move 20 80
-color "red"
-circle 10
-color "white"
-line 80 20
-color "red"
-circle 10
-```
-
-Chose one correct answer:
-
-- [ ]  A:  
-![lines-circle-a](https://github.com/foxygoat/evy/assets/1596871/49632572-a737-4d55-86cb-c76bcc145512)
-- [ ]  B:  
-![lines-circle-b](https://github.com/foxygoat/evy/assets/1596871/211767fa-67b3-4670-9449-9e4be9c9d740)
-- [ ]  C:  
-![lines-circle-c](https://github.com/foxygoat/evy/assets/1596871/b64f7111-b8bc-413d-a6d7-c274406f9cc5)
-- [ ]  D:  
-![lines-circle-d](https://github.com/foxygoat/evy/assets/1596871/b8c2ba8e-b59f-4cef-be51-62ace0026b96)
-- [ ]  E:  
-![lines-circle-e](https://github.com/foxygoat/evy/assets/1596871/89a4d923-2104-4cfe-b8e8-c7916297a8d0)
-
-<details>
-  <summary>Solution</summary>
-  A
-</details>
