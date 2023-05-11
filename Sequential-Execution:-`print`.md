@@ -1,5 +1,3 @@
-# Print output
-
 ## Q1
 
 What does this program output?
@@ -374,7 +372,3 @@ print "print 1 2 3"
 print "print 4 5 6"
 ```
 </details>
-
-what is the output of this program
-
-# Draw
