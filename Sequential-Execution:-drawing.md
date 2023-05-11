@@ -192,3 +192,27 @@ Choose two correct ways to complete the program
   <summary>Solution</summary>
   C D
 </details>
+
+## Q6
+
+Create the following drawing with colors `"black"`, `"red"` and `"yellow"` and a circle diameter of `40`.
+
+![aaf](https://github.com/foxygoat/evy/assets/1596871/f87009ff-8903-49e4-ab74-20186b13c2c9)
+
+Enter code:
+```evy
+
+```
+
+<details>
+  <summary>Sample solution</summary>
+
+```evy
+clear "black"
+color "red"
+rect 100 50
+move 50 50
+color "yellow"
+circle 20
+```
+</details>
