@@ -216,3 +216,44 @@ color "yellow"
 circle 20
 ```
 </details>
+
+## Q7
+
+Create the following drawing with colors `"black"` and `"yellow"` and a line width of `0.4`.  
+
+![lines](https://github.com/foxygoat/evy/assets/1596871/cd1f33fa-fdbe-4476-8349-5047ebb8e56e)
+
+There are 10 lines in total.
+
+Enter code:
+```evy
+
+```
+
+<details>
+  <summary>Sample solution</summary>
+
+```evy
+clear "yellow"
+width 0.4
+line 10 100
+move 0 10
+line 20 100
+move 0 20
+line 30 100
+move 0 30
+line 40 100
+move 0 40
+line 50 100
+move 0 50
+line 60 100
+move 0 60
+line 70 100
+move 0 70
+line 80 100
+move 0 80
+line 90 100
+move 0 90
+line 100 100
+```
+</details>
