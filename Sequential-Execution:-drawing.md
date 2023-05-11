@@ -219,11 +219,11 @@ circle 20
 
 ## Q7
 
-Create the following drawing with colors `"black"` and `"yellow"` and a line width of `0.4`.  
+Create the following drawing with colors `"black"` and `"aqua"` and a line width of `0.4`.  
 
-![lines](https://github.com/foxygoat/evy/assets/1596871/cd1f33fa-fdbe-4476-8349-5047ebb8e56e)
+![lines](https://github.com/foxygoat/evy/assets/1596871/394289ff-446a-4523-bd19-1a4f9a9c19d7)
 
-There are 10 lines in total.
+There are 12 lines in total.
 
 Enter code:
 ```evy
@@ -234,7 +234,7 @@ Enter code:
   <summary>Sample solution</summary>
 
 ```evy
-clear "yellow"
+clear "aqua"
 width 0.4
 line 10 100
 move 0 10
@@ -255,5 +255,7 @@ move 0 80
 line 90 100
 move 0 90
 line 100 100
+line 0 100
+line 0 0
 ```
 </details>
