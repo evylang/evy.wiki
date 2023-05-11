@@ -82,3 +82,37 @@ Chose one correct answer:
   <summary>Solution</summary>
   C
 </details>
+
+## Q4
+
+What does this program output?
+
+```evy
+clear "black"
+width 4
+move 20 80
+color "red"
+circle 10
+color "white"
+line 80 20
+color "red"
+circle 10
+```
+
+Chose one correct answer:
+
+- [ ]  A:  
+![lines-circle-a](https://github.com/foxygoat/evy/assets/1596871/7f7209be-f01a-4ddb-a249-bbaec80eb25f)
+- [ ]  B:  
+![lines-circle-b](https://github.com/foxygoat/evy/assets/1596871/4d73be9f-cab7-43d7-8f96-4e8aeb8832a9)
+- [ ]  C:  
+![lines-circle-c](https://github.com/foxygoat/evy/assets/1596871/22d6589f-086e-46df-a5c5-90e8b14d7ddf)
+- [ ]  D:  
+![lines-circle-d](https://github.com/foxygoat/evy/assets/1596871/0f6e1ceb-f8bc-4416-8754-7b7b48c458f6)
+- [ ]  E:  
+![lines-circle-e](https://github.com/foxygoat/evy/assets/1596871/62c539d6-3482-48ce-afc0-4e19f0479639)
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
