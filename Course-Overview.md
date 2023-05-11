@@ -15,10 +15,11 @@
    arrays, maps; indexing, slicing, ranging
 8. Miscellaneous:
    1. event handlers `on`
-   2. standard library: math, rand, string, advanced drawing, `printf`, `sprintf`
-   3. errors `err` (eg failed str2num)
-   4. `any`, reflection, type assertions
-   5. variadic functions
+   2. printf, sprintf; `\"`, `\n`, `\t`
+   3. standard library: math, rand, string, advanced drawing
+   4. errors `err` (eg failed str2num)
+   5. `any`, reflection, type assertions
+   6. variadic functions
 9. Algorithms & data structures  
     Trees, linked lists, recursion, search, sort, ...
 10. Modules / importing
