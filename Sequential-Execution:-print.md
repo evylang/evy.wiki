@@ -1,4 +1,9 @@
-# Practise
+# Practise Sequential Execution with `print`
+
+[Overview](https://github.com/foxygoat/evy/wiki) | 
+[Previous](https://github.com/foxygoat/evy/wiki/Sequential-Execution) |
+[Next](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-drawing) |
+About
 
 ## Q1
 
