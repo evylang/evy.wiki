@@ -223,7 +223,7 @@ Create the following drawing with colors `"black"` and `"aqua"` and a line width
 
 ![lines](https://github.com/foxygoat/evy/assets/1596871/394289ff-446a-4523-bd19-1a4f9a9c19d7)
 
-There are 12 lines in total.
+There are 10 lines in total.
 
 Enter code:
 ```evy
@@ -255,7 +255,5 @@ move 0 80
 line 90 100
 move 0 90
 line 100 100
-line 0 100
-line 0 0
 ```
 </details>
