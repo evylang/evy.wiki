@@ -8,6 +8,11 @@ The exercises are designed to build on each other gradually, so that you can lea
 
 The user interface will change significantly to accommodate user accounts and progress tracking. 
 
+### Exercise / Question taxonomy
+
+Exercises build on top of each other and should be done in order. They are labeled Q1, Q2 etc. Alternatives to a question are suffixed, e.g.
+Q1.1, Q1.2. This ensures that the same questions don't keep coming up and the student is presented with new challenges.
+
 ### Content structure
 
 The structure of the learning framework draws inspiration from Khan Academy's Maths curriculum:
@@ -46,8 +51,3 @@ With 3 out of 4 or 5 out of 7 correct answers one can progress to the next quiz 
 At the end of the unit there is a unit test with around 12 questions, similar to the already answered question. The unit is mastered ("100%") when the unit test too is answered perfectly.
 
 If the unit tests is done particularly poorly mastery score is taken away from the corresponding unit.
-
-### Exercise / Question taxonomy
-
-Exercises build on top of each other and should be done in order. They are labeled Q1, Q2 etc. Alternatives to a question are suffixed, e.g.
-Q1.1, Q1.2. This ensures that the same questions don't keep coming up and the student is presented with new challenges.
