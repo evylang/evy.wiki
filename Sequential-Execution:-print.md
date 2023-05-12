@@ -3,7 +3,7 @@
 [Overview](https://github.com/foxygoat/evy/wiki) | 
 [Previous](https://github.com/foxygoat/evy/wiki/Sequential-Execution) |
 [Next](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-drawing) |
-About
+[About](https://github.com/foxygoat/evy/wiki/About)
 
 ## Q1
 
