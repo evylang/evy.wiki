@@ -1,3 +1,5 @@
+# Practise
+
 ## Q1
 
 What does this program output?
@@ -131,7 +133,7 @@ Chose one correct answer:
   C
 </details>
 
-## Q3.b
+## Q3.1
 
 What does this program output?
 
@@ -176,7 +178,7 @@ Chose one correct answer:
   A
 </details>
 
-## Q4.a
+## Q4.1
 
 Which program creates the following output?
 
@@ -214,7 +216,7 @@ Chose two correct answer:
   A,D
 </details>
 
-## Q4.b
+## Q4.2
 
 Which program creates the following output?
 
@@ -258,7 +260,7 @@ Chose two correct answer:
   B,D
 </details>
 
-## Q5.a
+## Q5.1
 
 What does this program output
 
@@ -279,7 +281,7 @@ Say 'hello' twice.
 ```
 </details>
 
-## Q5.b
+## Q5.2
 
 What does this program output
 
@@ -302,7 +304,7 @@ Then leave.
 ```
 </details>
 
-## Q6.a
+## Q6.1
 
 Write a program that prints
 
@@ -325,7 +327,7 @@ print "4 5 6"
 ```
 </details>
 
-## Q6.b
+## Q6.2
 
 Write a program that prints
 
