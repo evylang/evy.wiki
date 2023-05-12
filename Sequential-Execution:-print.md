@@ -5,6 +5,9 @@
 
 <details>
   <summary>Explanation: print</summary>
+
+## The `print` instruction 
+
 The `print` instruction tells the computer to print something to the screen.
 The **argument** is the thing that you want the computer to print.
 The argument must be surrounded by quotation or talking marks `"`.
