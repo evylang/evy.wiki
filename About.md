@@ -39,3 +39,15 @@ For example:
     ├── _Unit_: Factoring code
     └── _Unit_: Structuring data
 ```
+
+A block consists of 4 or 7 questions/exercises. The block is "mastered" if all 4 or 7 questions have been answered correctly.
+With 3 out of 4 or 5 out of 7 correct answers one can progress to the next quiz to "level up". Quizzes are not required if blocks have been answered perfectly.
+
+At the end of the unit there is a unit test with around 12 questions, similar to the already answered question. The unit is mastered ("100%") when the unit test too is answered perfectly.
+
+If the unit tests is done particularly poorly mastery score is taken away from the corresponding unit.
+
+### Exercise / Question taxonomy
+
+Exercises build on top of each other and should be done in order. They are labeled Q1, Q2 etc. Alternatives to a question are suffixed, e.g.
+Q1.1, Q1.2. This ensures that the same questions don't keep coming up and the student is presented with new challenges.
