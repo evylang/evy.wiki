@@ -1,9 +1,13 @@
-# Practise Sequential Execution with drawing
-
 [Overview](https://github.com/foxygoat/evy/wiki) | 
 [Previous](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-print) |
 [Next](#) |
 [About](https://github.com/foxygoat/evy/wiki/About)
+
+<details>
+  <summary>Explanation: drawing</summary>
+
+## To be done
+</details>
 
 ## Q1.1
 
