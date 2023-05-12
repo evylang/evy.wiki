@@ -1,9 +1,41 @@
-# Practise Sequential Execution with `print`
-
 [Overview](https://github.com/foxygoat/evy/wiki) | 
 [Previous](https://github.com/foxygoat/evy/wiki/Sequential-Execution) |
 [Next](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-drawing) |
 [About](https://github.com/foxygoat/evy/wiki/About)
+
+<details>
+  <summary>Explanation: print</summary>
+The `print` instruction tells the computer to print something to the screen.
+The **argument** is the thing that you want the computer to print.
+The argument must be surrounded by quotation or talking marks `"`.
+For example, the following code will print the word `Hello` to the screen:
+
+```
+print "Hello"
+```
+
+`"Hello"` is the argument to `print`.
+
+Without the quotation marks the program will error:
+
+```
+❌ print Hello
+```
+
+`print` can take 0, 1, 2 or more arguments. Each argument is printed _without_ the quotation marks.
+Arguments are separated by a space. After the last argument has been printed a new line or return will be printed.
+
+The following program
+```
+print "1" "2" "3"
+print "look at me"
+```
+creates the output
+```
+1 2 3
+look at me
+```
+</details>
 
 ## Q1
 
