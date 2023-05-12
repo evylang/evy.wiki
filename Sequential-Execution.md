@@ -2,7 +2,7 @@
 
 [Overview](https://github.com/foxygoat/evy/wiki) |
 [Next](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-print) |
-About
+[About](https://github.com/foxygoat/evy/wiki/About)
 
 _Doing things step-by-step._
 
