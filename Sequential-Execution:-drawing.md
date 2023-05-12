@@ -160,7 +160,7 @@ color "brown"
 It is meant to create the following drawing:  
 ![star](https://github.com/foxygoat/evy/assets/1596871/6039ae2b-4f5c-4273-9956-2a047a3e0d89)
 
-However, the last two lines of the program got lost.  
+Sadly, the last two lines of the program got lost.  
 Choose two correct ways to complete the program
 
 - [ ]  A:  
