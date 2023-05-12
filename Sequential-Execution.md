@@ -1,5 +1,3 @@
-# Sequential Execution Explained
-
 [Overview](https://github.com/foxygoat/evy/wiki) |
 [Next](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-print) |
 [About](https://github.com/foxygoat/evy/wiki/About)
