@@ -13,36 +13,53 @@ Positions on the canvas are defined by a coordinate system, similar to the carte
 
 ## Drawing commands
 
-Evy has commands that can be used to create drawings. The `move` command sets the position of the drawing pen, and the `line` command draws a line from the current position of the pen to the specified coordinates. For example:
+Evy has commands that can be used to create drawings, for example `move`, `line`, `rect`, `circle`, `color`, `width`. 
 
+### Move and line
+
+The `move` command sets the position of the drawing pen, and the `line` command draws a line from the current position of the pen to the specified coordinates. For example:
 
 <table>
   <tr>
-    <td style="vertical-align: top;">
+    <td>
       <pre >
 move 20 40
-line 50 80</pre>
+line 50 50</pre>
     </td>
     <td>
-      <img width="200" alt="canvas with line" src="https://github.com/foxygoat/evy/assets/1596871/3fb00c0b-824d-4a12-88eb-8ded9c3cdfee">
+      <img width="300" alt="canvas with line" src="https://github.com/foxygoat/evy/assets/1596871/3fb00c0b-824d-4a12-88eb-8ded9c3cdfee">
     </td>
   </tr>
 </table>
 
-We use the `move` command to set the pen to position `20 40`. Then, we use the `line` command to draw a line to position `50 80`. This draws a line from the bottom left corner of the drawing area to the center of the drawing area.
+We use the `move` command to set the pen to position `20 40`. Then, we use the `line` command to draw a line to position `50 50`. This draws a line from the bottom left corner of the canvas to the center of the canvas. Image created with [evy code](https://evy.dev/#content=H4sIAAAAAAAAE0VQ0WrDMAx891cchsIGY1Fa52Wwp8G+oi9urCUC1y6O2277+qlOR42MfTqdzvIY2RfY6yyVrRlzzIoO8azgKqHO6M0xXxhbgiMTJTEG0jCm6zAVCVC2RP9zL6dXGv7bzEt8osATeqINNDoVbp6t+VJW8PaO4tPEIC3odRvoam6CFTQ/uekfHEEenDIKOYX2Hj1xypIqoj9wXNRI73Zb+Ii9/ZTi8ZED7+2Ltkp5OflR56z8XRf5Zbh11N5h51pWpbex7Zp3A4bdPd/+wJo/K3tgsz4BAAA).
 
+Here is an example of how to use these commands to draw a triangle.  Image created with [evy code](https://evy.dev/#content=H4sIAAAAAAAAE01Q20rEMBB9z1ccAgsKYtPdFovgk+BX7Eu2GduBbLKk0VW/3tmkUkNCZs45cx092QR9nTmTVmP0UbyT/xDnyi7PaNU5fhL2Bp1RngOhNxhWc9jQKlBNgymxg8Qkb7/XJObR9H/J58XfGUcTWmN2kNtIxt29Vu/CMp5fkGyYCEYErTwFOaUHRnVKPb7Fb5wBb5ww4lJwpR/5cYkcMrw9kV+kkNh6n+iMo37jZPEaHR31g6QKcbnYUabP9JUX/iF0dQFth0NXUAm9zaor3vUYDiteNrPiT//0Q9X/AuqxOfZsAQAA).
 
-We set the drawing pen with `move` to position `20 40`, that is 20 from the left and 40 from the bottom. From there, we draw with line a line to position `50 80`.
+<table>
+  <tr>
+    <td>
+      <pre >
+move 20 40
+line 50 80
+line 80 40
+line 20 40</pre>
+    </td>
+    <td>
+      <img width="300" alt="canvas with triangle and grid" src="https://github.com/foxygoat/evy/assets/1596871/47aa0ca5-7039-4ee6-b9d6-0c0610e61403">
+    </td>
+  </tr>
+</table>
 
+### Move and line
 
-https://evy.dev/#content=H4sIAAAAAAAAE0VQ0WrDMAx891cchsIGY1Fa52Wwp8G+oi9urCUC1y6O2277+qlOR42MfTqdzvIY2RfY6yyVrRlzzIoO8azgKqHO6M0xXxhbgiMTJTEG0jCm6zAVCVC2RP9zL6dXGv7bzEt8osATeqINNDoVbp6t+VJW8PaO4tPEIC3odRvoam6CFTQ/uekfHEEenDIKOYX2Hj1xypIqoj9wXNRI73Zb+Ii9/ZTi8ZED7+2Ltkp5OflR56z8XRf5Zbh11N5h51pWpbex7Zp3A4bdPd/+wJo/K3tgsz4BAAA=
+The `move` command sets the position of the drawing pen, and the `line` command draws a line from the current position of the pen to the specified coordinates. For example:
+
 
 move 
 line
 rect
 circle
 color
-
 width
-text
-textsize
+clear
