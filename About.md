@@ -48,6 +48,13 @@ For example:
 A block consists of 4 or 7 questions/exercises. The block is "mastered" if all 4 or 7 questions have been answered correctly.
 With 3 out of 4 or 5 out of 7 correct answers one can progress to the next quiz to "level up". Quizzes are not required if blocks have been answered perfectly.
 
-At the end of the unit there is a unit test with around 12 questions, similar to the already answered question. The unit is mastered ("100%") when the unit test too is answered perfectly.
+At the end of the unit there is a unit test with around 10 to 20 questions, similar to the already answered question. 
+The unit is mastered ("100%") when the unit test too is answered perfectly.
 
-If the unit tests is done particularly poorly mastery score is taken away from the corresponding unit.
+If the unit tests is done particularly poorly score is taken away from the corresponding unit.
+
+Each block gets an individual mastery level, but a block is only fully mastered if the unit test of the unit the block belongs to has been answered 100% correct as well.  
+Explanatory screenshot from Khanacademy:
+
+<img width="773" alt="Screenshot 2023-05-13 at 11 31 32 AM" src="https://github.com/foxygoat/evy/assets/1596871/2d262125-7080-4e0a-943e-ac4152b13b74">
+
