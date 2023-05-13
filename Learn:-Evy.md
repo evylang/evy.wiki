@@ -20,9 +20,9 @@ print "Hello world"
 
 Evy supports code comments, which are text that is ignored by the computer. Code comments are used to provide explanatory notes on code. To create a code comment, simply type two forward slashes `//`. Everything after the two forward slashes will be ignored by the computer.
 
-Here is an example of a code comment:
+Here is an example of code comments:
 
 ```evy
 // This is a code comment.
-print "Hello world" // This is another code comment.
+print "Hello world" // Inline code comment.
 ```
