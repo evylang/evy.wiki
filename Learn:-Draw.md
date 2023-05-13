@@ -100,7 +100,7 @@ circle 10</pre>
   </tr>
 </table>
 
-### `color`, `clear` and `width`
+### `color`
 
 The `color` command changes the color of the drawing pen. Evy supports all CSS color values, including semi-transparent ones. CSS colors can be a bit complex, but there are many named CSS colors that you can use, such as `"red"`, `"blue"`, and `"lightseagreen"`. For a complete list of named CSS colors, see the [Mozilla Developer documentation](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color).
 
@@ -132,7 +132,7 @@ circle 5</pre>
   </tr>
 </table>
 
-### Code comments
+### Code Comments
 
 Here is an example of how to use semi-transparent colors in Evy. We also introduce code comments in this example. Code comments are text that is ignored by the computer. They are used to provide explanatory notes on code. To create a code comment, simply type two forward slashes `//`. Everything after the two forward slashes until the end of the line will be ignored by the computer.
 
