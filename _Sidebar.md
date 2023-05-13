@@ -1,7 +1,7 @@
 [Overview](https://github.com/foxygoat/evy/wiki/) | [About](https://github.com/foxygoat/evy/wiki/About)
 
-### Sequential-Execution
+### Unit: Sequential Execution
 
 1. [Explanation](https://github.com/foxygoat/evy/wiki/Sequential-Execution)
-2. [Print](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-print)
-3. [Drawing](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-drawing)
+2. [Skill: Print](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-print)
+3. [Skill: Drawing](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-drawing)
