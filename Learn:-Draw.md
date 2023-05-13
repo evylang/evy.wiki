@@ -20,8 +20,8 @@ Evy has commands that can be used to create drawings:
 - `rect w h` draws a rectangle with the specified width and height.
 - `circle r` draws a circle at the current position of the pen with the given radius.
 - `color s` sets the color of the drawing pen.
+- `clear`, `clear s` clears the drawing area, optionally setting it to a color.
 - `width n` sets the width of the drawing pen.
-- `clear`, `clear x` clears the drawing area, optionally setting it to a color.
 
 You can explore more drawing commands such as `text`, `ellipse`, `dash` on the [Evy website](https://evy.dev/).
 
@@ -132,7 +132,7 @@ circle 5</pre>
   </tr>
 </table>
 
-### Code Comments
+### Transparent Colors and Code Comments
 
 Here is an example of how to use semi-transparent colors in Evy. We also introduce code comments in this example. Code comments are text that is ignored by the computer. They are used to provide explanatory notes on code. To create a code comment, simply type two forward slashes `//`. Everything after the two forward slashes until the end of the line will be ignored by the computer.
 
@@ -158,7 +158,63 @@ rect 40 40</pre>
 </table>
 
 ### `clear`
-TBD
+
+The `clear` command clears the canvas.
+
+<table>
+  <tr>
+    <td>
+      <pre >
+move 50 50
+circle 30
+clear
+rect 5 40</pre>
+    </td>
+    <td>
+      <img width="250" alt="canvas with single rectangle" src="https://github.com/foxygoat/evy/assets/1596871/b3c62bf4-38db-485d-b218-369bf9673db4">
+    </td>
+  </tr>
+</table>
+
+Optionally a color argument can be given to `clear`
+
+<table>
+  <tr>
+    <td>
+      <pre >
+move 50 50
+circle 10
+clear "green"</pre>
+    </td>
+    <td>
+      <img width="250" alt="empty canvas with green background" src="https://github.com/foxygoat/evy/assets/1596871/13d9d457-59dd-401b-b6d7-a17ec5fa7235">
+    </td>
+  </tr>
+</table>
 
 ### `width`
-TBD
+
+The `width` command sets the thickness of the line drawn by the pen.
+The following code will draw a series of lines of different thicknesses:
+
+<table>
+  <tr>
+    <td>
+      <pre >
+move 45 90
+line 45 80
+width 0.5
+line 45 70
+width 1
+line 45 60
+width 5
+line 45 50
+width 10
+line 45 30
+</pre>
+    </td>
+    <td>
+      <img width="250" alt="vertical lines with varying thickness" src="https://github.com/foxygoat/evy/assets/1596871/56002b98-7cb3-47ce-b17c-51382d0873b3">
+    </td>
+  </tr>
+</table>
