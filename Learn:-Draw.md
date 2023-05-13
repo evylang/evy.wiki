@@ -13,19 +13,19 @@ Positions on the canvas are defined by a coordinate system, similar to the carte
 
 ## Drawing commands
 
-Evy has instructions that can be used to create drawings:
+Evy has commands that can be used to create drawings:
 
 - `move x y` sets the position of the drawing pen.
 - `line x y ` draws a line from the current position of the pen to the specified coordinates.
 - `rect w h` draws a rectangle with the specified width and height.
 - `circle r` draws a circle at the current position of the pen with the given radius.
 - `color s` sets the color of the drawing pen.
-- `width` sets the width of the drawing pen.
-- `clear [x]` clears the drawing area, optionally setting it to a color.
+- `width n` sets the width of the drawing pen.
+- `clear`, `clear x` clears the drawing area, optionally setting it to a color.
 
-You can explore more drawing instructions such as `text`, `ellipse`, `dash` on the [Evy website](https://evy.dev/).
+You can explore more drawing commands such as `text`, `ellipse`, `dash` on the [Evy website](https://evy.dev/).
 
-### Move and line
+### `move` and `line`
 
 The `move` command sets the position of the drawing pen, and the `line` command draws a line from the current position of the pen to the specified coordinates. For example:
 
@@ -61,10 +61,41 @@ line 20 40</pre>
   </tr>
 </table>
 
-### Move and line
+### `rect` and `circle`
 
-The `move` command sets the position of the drawing pen, and the `line` command draws a line from the current position of the pen to the specified coordinates. For example:
+`rect` draws a rectangle with the given width and height at the current position of the pen.
+The position as moved to to `current_x + width` and `current_y + height`.
+`circle` draws a circle with the given radius. The centre of the circle is the current position of the 
+pen which is not moved.
 
+<table>
+  <tr>
+    <td>
+      <pre >
+move 50 50
+rect 10 20
+rect 30 10</pre>
+    </td>
+    <td>
+      <img width="300" alt="canvas with rectangles and grid" src="https://github.com/foxygoat/evy/assets/1596871/af8b19a9-22cd-46a9-b8ea-8d6ccbb43398">
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <pre >
+move 50 50
+circle 10</pre>
+    </td>
+    <td>
+      <img width="300" alt="canvas with rectangles and grid" src="https://github.com/foxygoat/evy/assets/1596871/784a8a33-d545-4ef7-8414-7f9b71d0e21c">
+    </td>
+  </tr>
+</table>
+
+### `color`, `clear` and `width`
+
+
+![circle](https://github.com/foxygoat/evy/assets/1596871/784a8a33-d545-4ef7-8414-7f9b71d0e21c)
 
 move 
 line
