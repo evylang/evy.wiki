@@ -25,7 +25,7 @@ Evy has commands that can be used to create drawings:
 
 You can explore more drawing commands such as `text`, `ellipse`, `dash` on the [Evy website](https://evy.dev/).
 
-### `move` and `line`
+### `move`
 
 The `move` command sets the position of the drawing pen, and the `line` command draws a line from the current position of the pen to the specified coordinates. For example:
 
@@ -37,14 +37,16 @@ move 20 40
 line 50 50</pre>
     </td>
     <td>
-      <img width="300" alt="canvas with line" src="https://github.com/foxygoat/evy/assets/1596871/3fb00c0b-824d-4a12-88eb-8ded9c3cdfee">
+      <img width="250" alt="canvas with line" src="https://github.com/foxygoat/evy/assets/1596871/3fb00c0b-824d-4a12-88eb-8ded9c3cdfee">
     </td>
   </tr>
 </table>
 
 We use the `move` command to set the pen to position `20 40`. Then, we use the `line` command to draw a line to position `50 50`. This draws a line from the bottom left corner of the canvas to the center of the canvas. Image created with [evy code](https://evy.dev/#content=H4sIAAAAAAAAE0VQ0WrDMAx891cchsIGY1Fa52Wwp8G+oi9urCUC1y6O2277+qlOR42MfTqdzvIY2RfY6yyVrRlzzIoO8azgKqHO6M0xXxhbgiMTJTEG0jCm6zAVCVC2RP9zL6dXGv7bzEt8osATeqINNDoVbp6t+VJW8PaO4tPEIC3odRvoam6CFTQ/uekfHEEenDIKOYX2Hj1xypIqoj9wXNRI73Zb+Ii9/ZTi8ZED7+2Ltkp5OflR56z8XRf5Zbh11N5h51pWpbex7Zp3A4bdPd/+wJo/K3tgsz4BAAA).
 
-Here is an example of how to use these commands to draw a triangle.  Image created with [evy code](https://evy.dev/#content=H4sIAAAAAAAAE01Q20rEMBB9z1ccAgsKYtPdFovgk+BX7Eu2GduBbLKk0VW/3tmkUkNCZs45cx092QR9nTmTVmP0UbyT/xDnyi7PaNU5fhL2Bp1RngOhNxhWc9jQKlBNgymxg8Qkb7/XJObR9H/J58XfGUcTWmN2kNtIxt29Vu/CMp5fkGyYCEYErTwFOaUHRnVKPb7Fb5wBb5ww4lJwpR/5cYkcMrw9kV+kkNh6n+iMo37jZPEaHR31g6QKcbnYUabP9JUX/iF0dQFth0NXUAm9zaor3vUYDiteNrPiT//0Q9X/AuqxOfZsAQAA).
+### `line`
+
+The `line` command draws a line from the current position of the pen to the specified coordinates. The current position of the pen is updated to new coordinates. Here is an example of how to draw a triangle.
 
 <table>
   <tr>
@@ -56,17 +58,15 @@ line 80 40
 line 20 40</pre>
     </td>
     <td>
-      <img width="300" alt="canvas with triangle and grid" src="https://github.com/foxygoat/evy/assets/1596871/47aa0ca5-7039-4ee6-b9d6-0c0610e61403">
+      <img width="250" alt="canvas with triangle and grid" src="https://github.com/foxygoat/evy/assets/1596871/47aa0ca5-7039-4ee6-b9d6-0c0610e61403">
     </td>
   </tr>
 </table>
 
-### `rect` and `circle`
+### `rect`
 
-`rect` draws a rectangle with the given width and height at the current position of the pen.
+The `rect` command draws a rectangle with the given width and height at the current position of the pen.
 The position as moved to to `current_x + width` and `current_y + height`.
-`circle` draws a circle with the given radius. The centre of the circle is the current position of the 
-pen which is not moved.
 
 <table>
   <tr>
@@ -77,9 +77,17 @@ rect 10 20
 rect 30 10</pre>
     </td>
     <td>
-      <img width="300" alt="canvas with rectangles and grid" src="https://github.com/foxygoat/evy/assets/1596871/af8b19a9-22cd-46a9-b8ea-8d6ccbb43398">
+      <img width="250" alt="canvas with rectangles and grid" src="https://github.com/foxygoat/evy/assets/1596871/af8b19a9-22cd-46a9-b8ea-8d6ccbb43398">
     </td>
   </tr>
+</table>
+
+### `circle`
+
+The `circle` command draws a circle with the given radius. The centre of the circle is the current position of the 
+pen which is not moved.
+
+<table>
   <tr>
     <td>
       <pre >
@@ -87,20 +95,70 @@ move 50 50
 circle 10</pre>
     </td>
     <td>
-      <img width="300" alt="canvas with rectangles and grid" src="https://github.com/foxygoat/evy/assets/1596871/784a8a33-d545-4ef7-8414-7f9b71d0e21c">
+      <img width="250" alt="canvas with rectangles and grid" src="https://github.com/foxygoat/evy/assets/1596871/784a8a33-d545-4ef7-8414-7f9b71d0e21c">
     </td>
   </tr>
 </table>
 
 ### `color`, `clear` and `width`
 
+The `color` command changes the color of the drawing pen. Evy supports all CSS color values, including semi-transparent ones. CSS colors can be a bit complex, but there are many named CSS colors that you can use, such as `"red"`, `"blue"`, and `"lightseagreen"`. For a complete list of named CSS colors, see the [Mozilla Developer documentation](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color).
 
-![circle](https://github.com/foxygoat/evy/assets/1596871/784a8a33-d545-4ef7-8414-7f9b71d0e21c)
+<table>
+  <tr>
+    <td>
+      <pre >
+move 50 50
+color "gold"
+circle 40
+color "orange"
+circle 35
+color "darkorange"
+circle 30
+color "orangered"
+circle 25
+color "red"
+circle 20
+color "firebrick"
+circle 15
+color "darkred"
+circle 10
+color "maroon"
+circle 5</pre>
+    </td>
+    <td>
+      <img width="250" alt="canvas with rectangles and grid" src="https://github.com/foxygoat/evy/assets/1596871/04947878-516d-4f13-9a29-eec1518fdc3e">
+    </td>
+  </tr>
+</table>
 
-move 
-line
-rect
-circle
-color
-width
-clear
+### Code comments
+
+Here is an example of how to use semi-transparent colors in Evy. We also introduce code comments in this example. Code comments are text that is ignored by the computer. They are used to provide explanatory notes on code. To create a code comment, simply type two forward slashes `//`. Everything after the two forward slashes until the end of the line will be ignored by the computer.
+
+The following code draws two rectangles, one red and one blue. The red rectangle is semi-transparent, while the blue rectangle is opaque.
+
+<table>
+  <tr>
+    <td>
+      <pre >
+move 20 20
+color "red"
+rect 40 40
+
+move 40 40
+// semi trasparent blue
+color "hsl(240deg 100% 50% / 50%)"
+rect 40 40</pre>
+    </td>
+    <td>
+      <img width="250" alt="canvas with transparent rectangles and grid" src="https://github.com/foxygoat/evy/assets/1596871/3fe0f4b5-0d22-4795-b1bd-2c8280af5533">
+    </td>
+  </tr>
+</table>
+
+### `clear`
+TBD
+
+### `width`
+TBD
