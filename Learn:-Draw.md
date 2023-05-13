@@ -17,7 +17,7 @@ Let's look at some commands that create drawing:
 
 ```
 move 20 40
-line 50 50
+line 50 80
 ```
 <img width="400" alt="canvas with line" src="https://github.com/foxygoat/evy/assets/1596871/4af4e6b0-3ef5-4e53-9a9f-c1954af01966">
 
