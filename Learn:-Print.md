@@ -1,4 +1,4 @@
-The `print` instruction tells the program to print something to the screen.
+The `print` command tells the program to print something to the screen.
 The **argument** is the thing that you want the program to print.
 The argument must be surrounded by quotation or talking marks `"`.
 For example, the following code will print the word `Hello` to the screen:
