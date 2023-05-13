@@ -48,6 +48,8 @@ For example:
     └── Unit: Structuring data
 ```
 
+### Mastery
+
 A skill consists of 4 or 7 questions. The skill is tracked as "proficient" if _all_ 4 or 7 questions have been answered correctly.
 With 3 out of 4 or 5 out of 7 correct answers one can progress to the next quiz to become "proficient". Quizzes are not required if skills have been answered perfectly. 
 
