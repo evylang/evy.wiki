@@ -17,4 +17,9 @@ print "How are you today?"
 ```
 
 First, the program prints `Hello world!`, after that it prints `How are
-you today?`. The order always stays the same.
+you today?`. The order always stays the same:
+
+```
+Hello world!
+How are you today?
+```
