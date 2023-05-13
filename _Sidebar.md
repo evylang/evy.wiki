@@ -1,5 +1,4 @@
-Overview](https://github.com/foxygoat/evy/wiki/) | [About](https://github.com/foxygoat/evy/wiki/About)
-
+[Overview](https://github.com/foxygoat/evy/wiki/) | [About](https://github.com/foxygoat/evy/wiki/About)
 
 ### Unit: Sequential Execution
 
