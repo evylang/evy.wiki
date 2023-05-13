@@ -4,6 +4,6 @@
 
 1. [Learn](https://github.com/foxygoat/evy/wiki/Learn:-Sequential-Execution)
 2. [Learn: Print](https://github.com/foxygoat/evy/wiki/Learn:-Print)
-3. [🏃‍♀️ Practise: Print](https://github.com/foxygoat/evy/wiki/Practice:-Print)
+3. [👉 Practise: Print 👈](https://github.com/foxygoat/evy/wiki/Practice:-Print)
 4. [Learn: Draw](https://github.com/foxygoat/evy/wiki/Learn:-Draw)
-5. [🏋️‍♀️ Practise: Draw](https://github.com/foxygoat/evy/wiki/Practice:-Draw)
+5. [👉 Practise: Draw 👈](https://github.com/foxygoat/evy/wiki/Practice:-Draw)
