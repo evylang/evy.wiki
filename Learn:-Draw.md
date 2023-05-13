@@ -136,7 +136,7 @@ circle 5</pre>
 
 Here is an example of how to use semi-transparent colors in Evy. We also introduce code comments in this example. Code comments are text that is ignored by the computer. They are used to provide explanatory notes on code. To create a code comment, simply type two forward slashes `//`. Everything after the two forward slashes until the end of the line will be ignored by the computer.
 
-The following code draws two rectangles, one red and one blue. The red rectangle is semi-transparent, while the blue rectangle is opaque.
+The following code draws two squares, one red and one blue. The red square is semi-transparent, while the blue square is opaque.
 
 <table>
   <tr>
