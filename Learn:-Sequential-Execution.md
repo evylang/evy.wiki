@@ -1,7 +1,3 @@
-[Overview](https://github.com/foxygoat/evy/wiki) |
-[Next](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-print) |
-[About](https://github.com/foxygoat/evy/wiki/About)
-
 _Doing things step-by-step._
 
 A computer program  executes instructions sequentially, that is to say
