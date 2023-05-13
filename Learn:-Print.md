@@ -1,5 +1,5 @@
-The `print` instruction tells the computer to print something to the screen.
-The **argument** is the thing that you want the computer to print.
+The `print` instruction tells the program to print something to the screen.
+The **argument** is the thing that you want the program to print.
 The argument must be surrounded by quotation or talking marks `"`.
 For example, the following code will print the word `Hello` to the screen:
 
@@ -9,7 +9,7 @@ print "Hello"
 
 `"Hello"` is the argument to `print`.
 
-Without the quotation marks the program will error:
+The program will generate an error without the quotation marks.
 
 ```
 ❌ print Hello
