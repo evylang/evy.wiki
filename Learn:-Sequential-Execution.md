@@ -1,6 +1,6 @@
 _Doing things step-by-step._
 
-A computer program  executes instructions sequentially, that is to say
+A computer program  executes commands sequentially, that is to say
 it follows instructions one at a time. It can't skip steps or go back
 and forth. If it does, it'll get confused and won't work.
 
