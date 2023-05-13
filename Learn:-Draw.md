@@ -13,7 +13,17 @@ Positions on the canvas are defined by a coordinate system, similar to the carte
 
 ## Drawing commands
 
-Evy has commands that can be used to create drawings, for example `move`, `line`, `rect`, `circle`, `color`, `width`. 
+Evy has instructions that can be used to create drawings:
+
+- `move x y` sets the position of the drawing pen.
+- `line x y ` draws a line from the current position of the pen to the specified coordinates.
+- `rect w h` draws a rectangle with the specified width and height.
+- `circle r` draws a circle at the current position of the pen with the given radius.
+- `color s` sets the color of the drawing pen.
+- `width` sets the width of the drawing pen.
+- `clear [x]` clears the drawing area, optionally setting it to a color.
+
+You can explore more drawing instructions such as `text`, `ellipse`, `dash` on the [Evy website](https://evy.dev/).
 
 ### Move and line
 
