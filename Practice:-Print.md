@@ -1,8 +1,3 @@
-[Overview](https://github.com/foxygoat/evy/wiki) | 
-[Previous](https://github.com/foxygoat/evy/wiki/Sequential-Execution) |
-[Next](https://github.com/foxygoat/evy/wiki/Sequential-Execution:-drawing) |
-[About](https://github.com/foxygoat/evy/wiki/About)
-
 <details>
   <summary>Explanation: print</summary>
 
