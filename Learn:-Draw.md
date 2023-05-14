@@ -110,7 +110,9 @@ circle 10</pre>
 
 ### `color`
 
-The `color` command changes the color of the drawing pen. Evy supports all [CSS color values](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), including semi-transparent ones. [CSS (Cascading Style Sheets)](https://developer.mozilla.org/en-US/docs/Web/CSS) is a web standard for styling websites. CSS colors can be a bit complex, but there are many **named CSS colors** that you can use, such as `"red"`, `"blue"`, and `"lightseagreen"`. For a complete list of named CSS colors, see the [Mozilla Developer documentation](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color).
+The `color` command changes the color of the drawing pen. Evy supports all [CSS color values](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), including semi-transparent ones. [CSS (Cascading Style Sheets)](https://developer.mozilla.org/en-US/docs/Web/CSS) is a language used to style websites. CSS colors can be a bit complex, but there are many **named CSS colors** that you can use, such as `"red"`, `"blue"`, and `"lightseagreen"`. For a complete list of named CSS colors, see the [Mozilla Developer documentation](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color).
+
+For example, if you want to change the color of the pen to red, you would type `color red`. If you want to change the color of the pen to a semi-transparent blue, you would type `color rgba(0, 0, 255, 0.5)`.
 
 <table>
   <tr>
@@ -156,7 +158,7 @@ rect 40 40
 
 move 40 40
 // semi trasparent blue
-color "hsl(240deg 100% 50% / 50%)"
+color "rgba(0, 0, 255, 0.5)"
 rect 40 40</pre>
     </td>
     <td>
