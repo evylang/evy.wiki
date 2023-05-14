@@ -4,7 +4,7 @@
 
 Positions on the canvas are defined by a coordinate system, similar to the Cartesian coordinate system used in mathematics. The horizontal dimension is called the **x-axis**, and the vertical dimension is called the **y-axis**. 
 
-A point on the canvas is defined by its **x** and **y coordinates**, which are written as `x y`.  For example, the point 30, 50 has an x-coordinate of 30 and a y-coordinate of 50.
+A point on the canvas is defined by its **x** and **y coordinates**, which are written as `x y`.  For example, the point `10 20` has an x-coordinate of 10 and a y-coordinate of 20.
 
 The canvas ranges from coordinates `0 0` to `100 100`. This means that the corners of the canvas have the following coordinates:
 
@@ -13,7 +13,7 @@ The canvas ranges from coordinates `0 0` to `100 100`. This means that the corne
 - Top left: `0 100`  
 - Top right: `100 100`
 
-The center of the canvas has the coordinates `50 50`. The point `30 50` is located 30 units from the left edge of the canvas and 50 units from the bottom edge.
+The center of the canvas has the coordinates `50 50`. The point `10 20` is located 10 units from the left edge of the canvas and 20 units from the bottom edge.
 
 <img width="600" alt="evy playground with coordinates and labels" src="https://github.com/foxygoat/evy/assets/1596871/e1147c96-2832-48cb-950e-e04a27d15686">
 
@@ -22,14 +22,14 @@ The center of the canvas has the coordinates `50 50`. The point `30 50` is locat
 Evy has commands that can be used to create drawings:
 
 - `move x y` sets the position of the drawing pen.
-- `line x y ` draws a line from the current position of the pen to the specified coordinates.
-- `rect w h` draws a rectangle with the specified width and height.
-- `circle r` draws a circle at the current position of the pen with the given radius.
+- `line x y ` draws a line from the current position of the pen to the specified coordinates `x y`.
+- `rect w h` draws a rectangle with the specified width `w` and height `h`.
+- `circle r` draws a circle at the current position of the pen with the given radius `r`.
 - `color s` sets the color of the drawing pen.
-- `clear`, `clear s` clears the drawing area, optionally setting it to a color.
-- `width n` sets the width of the drawing pen.
+- `clear`, `clear s` clears the drawing area, optionally setting it to a given color.
+- `width n` sets the width of the drawing pen to `n` units.
 
-You can explore more drawing commands such as `text`, `ellipse`, `dash` on the [Evy website](https://evy.dev/).
+You can explore more drawing commands such as `text`, `ellipse`, `dash` and more on the [Evy website](https://evy.dev/).
 
 ### `move`
 
@@ -48,7 +48,9 @@ line 50 50</pre>
   </tr>
 </table>
 
-We use the `move` command to set the pen to position `20 40`. Then, we use the `line` command to draw a line to position `50 50`. This draws a line from the bottom left corner of the canvas to the center of the canvas. Image created with [evy code](https://evy.dev/#content=H4sIAAAAAAAAE0VQ0WrDMAx891cchsIGY1Fa52Wwp8G+oi9urCUC1y6O2277+qlOR42MfTqdzvIY2RfY6yyVrRlzzIoO8azgKqHO6M0xXxhbgiMTJTEG0jCm6zAVCVC2RP9zL6dXGv7bzEt8osATeqINNDoVbp6t+VJW8PaO4tPEIC3odRvoam6CFTQ/uekfHEEenDIKOYX2Hj1xypIqoj9wXNRI73Zb+Ii9/ZTi8ZED7+2Ltkp5OflR56z8XRf5Zbh11N5h51pWpbex7Zp3A4bdPd/+wJo/K3tgsz4BAAA).
+We use the `move` command to set the pen to position `20 40`. Then, we use the `line` command to draw a line to position `50 50`. This draws a line from the bottom left corner of the canvas to the center of the canvas. 
+
+Note, this and all following image are created with [evy code](https://evy.dev/#content=H4sIAAAAAAAAE0VQ0WrDMAx891cchsIGY1Fa52Wwp8G+oi9urCUC1y6O2277+qlOR42MfTqdzvIY2RfY6yyVrRlzzIoO8azgKqHO6M0xXxhbgiMTJTEG0jCm6zAVCVC2RP9zL6dXGv7bzEt8osATeqINNDoVbp6t+VJW8PaO4tPEIC3odRvoam6CFTQ/uekfHEEenDIKOYX2Hj1xypIqoj9wXNRI73Zb+Ii9/ZTi8ZED7+2Ltkp5OflR56z8XRf5Zbh11N5h51pWpbex7Zp3A4bdPd/+wJo/K3tgsz4BAAA).
 
 ### `line`
 
@@ -71,8 +73,7 @@ line 20 40</pre>
 
 ### `rect`
 
-The `rect` command draws a rectangle with the given width and height at the current position of the pen.
-The position as moved to to `current_x + width` and `current_y + height`.
+The `rect` command draws a rectangle with the given width and height at the pen's current position. If the pen is currently at position `50 50`, and you type rect `10 20`, the program will draw a rectangle with width 10 and height 20, and then move the pen to position `60 70`.
 
 <table>
   <tr>
