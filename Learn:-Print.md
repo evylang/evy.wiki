@@ -16,7 +16,7 @@ The program will generate an error without the quotation marks.
 ```
 
 `print` can take 0, 1, 2 or more arguments. Each argument is printed _without_ the quotation marks.
-Arguments are separated by a space. After the last argument has been printed a new line or return will be printed.
+Arguments are separated by a single space. After the last argument has been printed a new line or return will be printed.
 
 The following program
 ```
