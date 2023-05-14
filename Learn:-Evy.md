@@ -1,8 +1,8 @@
-Evy is a programming language that makes it easy to learn to code. It is designed for beginners, with a simple and intuitive syntax.  
+Evy is a programming language that helps you learn how to code. It's made for people who are just starting out, and it has simple rules that make it easy to understand.
 
 ## Evy website
 
-You can try it out on the Evy website [evy.dev](https://evy.dev), where you can choose from a variety of examples to get started. If you have some programming experience, you may also find the [Syntax by Example](https://github.com/foxygoat/evy/blob/master/docs/syntax_by_example.md) or the [language specification](https://github.com/foxygoat/evy/blob/master/docs/syntax_grammar.md) helpful.
+You can try it out on the Evy website [evy.dev](https://evy.dev), where you can choose from a variety of examples to get you started. If you have some programming experience, you may also find the [Syntax by Example](https://github.com/foxygoat/evy/blob/master/docs/syntax_by_example.md) or the [Language Specification](https://github.com/foxygoat/evy/blob/master/docs/syntax_grammar.md) helpful.
 
 Write your code on the left. Click `Run` to see the output on the right, including any text or drawings that your code generates. 
 
