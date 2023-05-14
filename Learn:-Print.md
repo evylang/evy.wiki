@@ -9,7 +9,7 @@ print "Hello"
 
 `"Hello"` is the argument to `print`.
 
-The program will generate an error without the quotation marks.
+Without the quotation marks, this program will generate an error.
 
 ```
 ❌ print Hello
