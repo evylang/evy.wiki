@@ -91,8 +91,9 @@ rect 30 10</pre>
 
 ### `circle`
 
-The `circle` command draws a circle with the given radius. The centre of the circle is the current position of the 
-pen which is not moved.
+The `circle` command draws a circle with the given radius. The center of the circle is the pen's current position, and the pen does not move.
+
+For example, if the pen is currently at position `50 50`, and you type `circle 10`, the program will draw a circle with radius 10, centered at position `50 50`. The pen will still be at position `50 50` after the circle is drawn.
 
 <table>
   <tr>
@@ -109,7 +110,7 @@ circle 10</pre>
 
 ### `color`
 
-The `color` command changes the color of the drawing pen. Evy supports all CSS color values, including semi-transparent ones. CSS colors can be a bit complex, but there are many named CSS colors that you can use, such as `"red"`, `"blue"`, and `"lightseagreen"`. For a complete list of named CSS colors, see the [Mozilla Developer documentation](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color).
+The `color` command changes the color of the drawing pen. Evy supports all [CSS color values](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), including semi-transparent ones. [CSS (Cascading Style Sheets)](https://developer.mozilla.org/en-US/docs/Web/CSS) is a web standard for styling websites. CSS colors can be a bit complex, but there are many **named CSS colors** that you can use, such as `"red"`, `"blue"`, and `"lightseagreen"`. For a complete list of named CSS colors, see the [Mozilla Developer documentation](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color).
 
 <table>
   <tr>
