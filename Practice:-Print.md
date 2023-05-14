@@ -1,4 +1,4 @@
-## Q1
+## Q1.1
 
 What does this program output?
 
@@ -36,7 +36,7 @@ Chose one correct answer:
   B
 </details>
 
-## Q2
+## Q2.1
 
 What does this program output?
 
@@ -79,7 +79,7 @@ Chose one correct answer:
   B
 </details>
 
-## Q3.a
+## Q3.1
 
 What does this program output?
 
