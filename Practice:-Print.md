@@ -35,6 +35,7 @@ Chose one correct answer:
   <summary>Solution</summary>
   B
 </details>
+
 ## Q1.2
 
 What does this program output?
