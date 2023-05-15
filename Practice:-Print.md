@@ -3,6 +3,43 @@
 What does this program output?
 
 ```evy
+print "hello"
+```
+
+Chose one correct answer:
+
+- [ ]  A:
+
+    ```
+    "hello"
+    ```
+- [ ]  B:
+
+    ```
+    hello
+    ```
+- [ ]  C:
+
+    ```
+    print hello
+    ```
+- [ ]  D:
+
+    ```
+    print "hello"
+    ```
+- [ ] E: program errors
+- [ ] F: none of the above
+
+<details>
+  <summary>Solution</summary>
+  B
+</details>
+## Q1.2
+
+What does this program output?
+
+```evy
 print "hola
 ```
 
@@ -36,43 +73,6 @@ Chose one correct answer:
   E
 </details>
 
-## Q1.1
-
-What does this program output?
-
-```evy
-print "hello"
-```
-
-Chose one correct answer:
-
-- [ ]  A:
-
-    ```
-    "hello"
-    ```
-- [ ]  B:
-
-    ```
-    hello
-    ```
-- [ ]  C:
-
-    ```
-    print hello
-    ```
-- [ ]  D:
-
-    ```
-    print "hello"
-    ```
-- [ ] E: program errors
-- [ ] F: none of the above
-
-<details>
-  <summary>Solution</summary>
-  B
-</details>
 
 ## Q2.1
 
