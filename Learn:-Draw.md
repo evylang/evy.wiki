@@ -189,7 +189,7 @@ rect 5 40</pre>
   </tr>
 </table>
 
-Optionally a color argument can be given to `clear`
+Optionally, you can specify a color to clear the canvas to. In the following example, the canvas is cleared to green:
 
 <table>
   <tr>
