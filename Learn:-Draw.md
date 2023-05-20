@@ -15,7 +15,7 @@ The canvas ranges from coordinates `0 0` to `100 100`. This means that the corne
 
 The center of the canvas has the coordinates `50 50`. The point `10 20` is located 10 units from the left edge of the canvas and 20 units from the bottom edge.
 
-<img width="600" alt="evy playground with coordinates and labels" src="https://github.com/foxygoat/evy/assets/1596871/e1147c96-2832-48cb-950e-e04a27d15686">
+<img width="600" alt="evy playground with coordinates and labels" src="https://github.com/foxygoat/evy/assets/1596871/d5b68821-dea6-42c5-a140-89732d779f7d">
 
 ## Drawing commands
 
@@ -110,7 +110,8 @@ circle 10</pre>
 
 ### `color`
 
-The `color` command changes the color of the drawing pen. Evy supports all [CSS color values](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), including semi-transparent ones. [CSS (Cascading Style Sheets)](https://developer.mozilla.org/en-US/docs/Web/CSS) is a language used to style websites. CSS colors can be a bit complex, but there are many **named CSS colors** that you can use, such as `"red"`, `"blue"`, and `"lightseagreen"`. For a complete list of named CSS colors, see the [Mozilla Developer documentation](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color).
+The `color` command changes the color of the drawing pen. Evy supports all [CSS color values](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value), including semi-transparent ones. [CSS (Cascading Style Sheets)](https://developer.mozilla.org/en-US/docs/Web/CSS) is a language used to style websites.
+CSS colors can be complex, but Josh Comeau has written a great [article](https://www.joshwcomeau.com/css/color-formats/) explaining them in detail. You can start by using the simpler **named CSS colors**, such as `"red"`, `"blue"`, and `"lightseagreen"`. For a complete list of named CSS colors, see the [Mozilla Developer documentation](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color).
 
 For example, if you want to change the color of the pen to red, you would type `color red`. If you want to change the color of the pen to a semi-transparent blue, you would type `color rgba(0, 0, 255, 0.5)`.
 
@@ -146,7 +147,7 @@ circle 5</pre>
 
 Here is an example of how to use semi-transparent colors in Evy. We also introduce code comments in this example. Code comments are text that is ignored by the computer. They are used to provide explanatory notes on code. To create a code comment, simply type two forward slashes `//`. Everything after the two forward slashes until the end of the line will be ignored by the computer.
 
-The following code draws two squares, one red and one blue. The red square is semi-transparent, while the blue square is opaque.
+The following code draws two squares, one red and one blue. The blue square is semi-transparent, while the red square is opaque.
 
 <table>
   <tr>
