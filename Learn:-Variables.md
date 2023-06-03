@@ -28,7 +28,7 @@ This will print the following output:
 abc 123 true
 ```
 
-👉 Note: We cannot always derive the data type of a value by its output alone. 
+👉 Note: We cannot always determine the data type of a value by its output alone. 
 For example, the following code will print `1 1 true true`:
 
 ```
