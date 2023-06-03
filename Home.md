@@ -2,7 +2,7 @@
 
 1. Sequential Instruction Execution  
     `print`; `rect`, `circle`, `line`, `move`, `color`  
-2. Variables and types  
+2. Types and Variables
     `num`, `string`, `bool`, Declaration (typed, inferred). `read`
 3. Flow control  
     `while`, `if`, `for`
