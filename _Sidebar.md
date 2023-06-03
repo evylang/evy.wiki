@@ -8,3 +8,4 @@
 4. [Practise: Print 👈](https://github.com/foxygoat/evy/wiki/Practice:-Print)
 5. [Learn: Draw](https://github.com/foxygoat/evy/wiki/Learn:-Draw)
 6. [Practise: Draw 👈](https://github.com/foxygoat/evy/wiki/Practice:-Draw)
+7. [Learn: Variables](https://github.com/foxygoat/evy/wiki/Learn:-Variables)
