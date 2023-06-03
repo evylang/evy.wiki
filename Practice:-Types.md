@@ -1,0 +1,377 @@
+## Q1.1
+
+What is the type of `2`?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  C
+</details>
+
+## Q1.2
+
+What is the type of `-2.3`?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  C
+</details>
+
+## Q1.3
+
+What is the type of `0`?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  C
+</details>
+
+## Q2.1
+
+What is the type of `true`?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  B
+</details>
+
+## Q2.2
+
+What is the type of `false`?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  B
+</details>
+
+## Q3.1
+
+What is the type of `"abc"`?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
+
+## Q3.2
+
+What is the type of `"Howdie!"`?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
+
+## Q4.1
+
+What is the type of `"1"`?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
+
+## Q4.2
+
+What is the type of `"-3.1"`?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
+
+## Q4.3
+
+What is the type of `"true"`?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
+
+## Q4.3
+
+What is the type of `"false"`?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
+
+## Q5.1
+
+What does this program output?
+
+```evy
+print 1 2 12
+```
+
+Chose one correct answer:
+
+- [ ]  A:
+
+    ```
+    1212
+    ```
+- [ ]  B:
+
+    ```
+    1 2 12
+    ```
+- [ ]  C:
+
+    ```
+    print 1 2 12
+    ```
+- [ ] E: program errors
+- [ ] F: none of the above
+
+<details>
+  <summary>Solution</summary>
+  B
+</details>
+
+## Q5.2
+
+What does this program output?
+
+```evy
+print false true
+```
+
+Chose one correct answer:
+
+- [ ]  A:
+
+    ```
+    false true
+    ```
+- [ ]  B:
+
+    ```
+    false
+    true
+    ```
+- [ ]  C:
+
+    ```
+    print false true
+    ```
+- [ ] E: program errors
+- [ ] F: none of the above
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
+
+## Q6.1
+
+What does this program output?
+
+```evy
+print false "true"
+```
+
+Chose one correct answer:
+
+- [ ]  A:
+
+    ```
+    false true
+    ```
+- [ ]  B:
+
+    ```
+    false "true"
+    ```
+- [ ]  C:
+
+    ```
+    print false "true"
+    ```
+- [ ] E: program errors
+- [ ] F: none of the above
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
+
+## Q6.2
+
+What does this program output?
+
+```evy
+print 1 "2"
+```
+
+Chose one correct answer:
+
+- [ ]  A:
+
+    ```
+    1 2
+    ```
+- [ ]  B:
+
+    ```
+    1 "2"
+    ```
+- [ ]  C:
+
+    ```
+    print 1 "2"
+    ```
+- [ ] E: program errors
+- [ ] F: none of the above
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
+
+## Q6.2
+
+What does this program output?
+
+```evy
+print 1 "2
+```
+
+Chose one correct answer:
+
+- [ ]  A:
+
+    ```
+    1 2
+    ```
+- [ ]  B:
+
+    ```
+    1 "2"
+    ```
+- [ ]  C:
+
+    ```
+    print 1 "2"
+    ```
+- [ ] E: program errors
+- [ ] F: none of the above
+
+<details>
+  <summary>Solution</summary>
+  E
+</details>
+
+## Q7.1
+
+Which program creates the following output?
+
+```
+true false
+```
+
+Chose three correct answer:
+
+- [ ] A: 
+
+    ```
+    print "true" false
+    ```
+- [ ] B:
+
+    ```
+    print "true false"
+    ```
+- [ ] C:
+
+    ```
+    print true false
+    ```
+- [ ] D:
+
+    ```
+    print "tru" false
+    ```
+
+<details>
+  <summary>Solution</summary>
+  A,B,C
+</details>
