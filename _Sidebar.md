@@ -1,6 +1,6 @@
 [Overview](https://github.com/foxygoat/evy/wiki/) | [About](https://github.com/foxygoat/evy/wiki/About) | [Playground](https://evy.dev/)
 
-### Unit: Sequential Execution
+### Unit 1: Sequential Execution
 
 1. [Learn Evy](https://github.com/foxygoat/evy/wiki/Learn:-Evy) 
 2. [Learn: Sequential Execution](https://github.com/foxygoat/evy/wiki/Learn:-Sequential-Execution)
@@ -9,7 +9,7 @@
 5. [Learn: Draw](https://github.com/foxygoat/evy/wiki/Learn:-Draw)
 6. [Practise: Draw 👈](https://github.com/foxygoat/evy/wiki/Practice:-Draw)
 
-### Unit: Types and Variables
+### Unit 2: Types and Variables
 
 1. [Learn: Variables](https://github.com/foxygoat/evy/wiki/Learn:-Variables)
 2. [Practise: Types 👈](https://github.com/foxygoat/evy/wiki/Practice:-Types)
