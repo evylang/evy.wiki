@@ -14,3 +14,4 @@
 1. [Learn: Variables](https://github.com/foxygoat/evy/wiki/Learn:-Variables)
 2. [Practise: Types 👈](https://github.com/foxygoat/evy/wiki/Practice:-Types)
 3. [Practise: Variables 👈](https://github.com/foxygoat/evy/wiki/Practice:-Variables)
+4. [Practise: Read 👈](https://github.com/foxygoat/evy/wiki/Practice:-Read)
