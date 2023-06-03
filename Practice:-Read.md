@@ -50,3 +50,6 @@ Chose one correct answer:
   <summary>Solution</summary>
   C
 </details>
+
+
+TBD: error cases
