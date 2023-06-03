@@ -34,4 +34,4 @@ Chose one correct answer:
 
 ## Q1.2
 
-TBD
+TBD (include error cases)
