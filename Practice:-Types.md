@@ -375,3 +375,139 @@ Chose three correct answer:
   <summary>Solution</summary>
   A,B,C
 </details>
+
+## Q7.1
+
+Which program creates the following output?
+
+```
+1 2
+```
+
+Chose three correct answer:
+
+- [ ] A: 
+
+    ```
+    print "1" 2
+    ```
+- [ ] B:
+
+    ```
+    print "1 2"
+    ```
+- [ ] C:
+
+    ```
+    print 1 2
+    ```
+- [ ] D:
+
+    ```
+    print "1 " 2
+    ```
+
+<details>
+  <summary>Solution</summary>
+  A,B,C
+</details>
+
+## Q7.1
+
+Which program creates the following output?
+
+```
+true false
+```
+
+Chose three correct answer:
+
+- [ ] A: 
+
+    ```
+    print "true" false
+    ```
+- [ ] B:
+
+    ```
+    print "true false"
+    ```
+- [ ] C:
+
+    ```
+    print true false
+    ```
+- [ ] D:
+
+    ```
+    print "tru" false
+    ```
+
+<details>
+  <summary>Solution</summary>
+  A,B,C
+</details>
+
+## Q8.1
+
+What type is the argument of the `color` command?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
+
+## Q8.2
+
+What type is the argument of the `circle` command?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  C
+</details>
+
+## Q8.3
+
+What type is the argument of the `width` command?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
+
+## Q8.4
+
+What type is the argument of the `clear` command?
+
+Chose one correct answer:
+
+- [ ] A: `string`
+- [ ] B: `bool`
+- [ ] C: `num`
+- [ ] D: none of the above
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
