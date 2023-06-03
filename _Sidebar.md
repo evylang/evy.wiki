@@ -8,5 +8,9 @@
 4. [Practise: Print 👈](https://github.com/foxygoat/evy/wiki/Practice:-Print)
 5. [Learn: Draw](https://github.com/foxygoat/evy/wiki/Learn:-Draw)
 6. [Practise: Draw 👈](https://github.com/foxygoat/evy/wiki/Practice:-Draw)
-7. [Learn: Variables](https://github.com/foxygoat/evy/wiki/Learn:-Variables)
-8. [Practise: Variables 👈](https://github.com/foxygoat/evy/wiki/Practice:-Variables)
+
+### Unit: Types and Variables
+
+1. [Learn: Variables](https://github.com/foxygoat/evy/wiki/Learn:-Variables)
+2. [Practise: Types 👈](https://github.com/foxygoat/evy/wiki/Practice:-Types)
+3. [Practise: Variables 👈](https://github.com/foxygoat/evy/wiki/Practice:-Variables)
