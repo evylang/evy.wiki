@@ -46,7 +46,7 @@ Chose one correct answer:
   C
 </details>
 
-## Q2.1
+## Q1.4
 
 What is the type of `true`?
 
@@ -62,7 +62,7 @@ Chose one correct answer:
   B
 </details>
 
-## Q2.2
+## Q1.5
 
 What is the type of `false`?
 
@@ -78,7 +78,7 @@ Chose one correct answer:
   B
 </details>
 
-## Q3.1
+## Q2.1
 
 What is the type of `"abc"`?
 
@@ -94,7 +94,7 @@ Chose one correct answer:
   A
 </details>
 
-## Q3.2
+## Q2.2
 
 What is the type of `"Howdie!"`?
 
@@ -110,7 +110,7 @@ Chose one correct answer:
   A
 </details>
 
-## Q4.1
+## Q3.1
 
 What is the type of `"1"`?
 
@@ -126,7 +126,7 @@ Chose one correct answer:
   A
 </details>
 
-## Q4.2
+## Q3.2
 
 What is the type of `"-3.1"`?
 
@@ -142,7 +142,7 @@ Chose one correct answer:
   A
 </details>
 
-## Q4.3
+## Q3.3
 
 What is the type of `"true"`?
 
@@ -158,7 +158,7 @@ Chose one correct answer:
   A
 </details>
 
-## Q4.3
+## Q3.4
 
 What is the type of `"false"`?
 
@@ -174,7 +174,7 @@ Chose one correct answer:
   A
 </details>
 
-## Q5.1
+## Q4.1
 
 What does this program output?
 
@@ -207,7 +207,7 @@ Chose one correct answer:
   B
 </details>
 
-## Q5.2
+## Q4.2
 
 What does this program output?
 
@@ -241,7 +241,7 @@ Chose one correct answer:
   A
 </details>
 
-## Q6.1
+## Q5.1
 
 What does this program output?
 
@@ -274,7 +274,7 @@ Chose one correct answer:
   A
 </details>
 
-## Q6.2
+## Q5.2
 
 What does this program output?
 
@@ -307,7 +307,7 @@ Chose one correct answer:
   A
 </details>
 
-## Q6.2
+## Q5.3
 
 What does this program output?
 
@@ -340,7 +340,7 @@ Chose one correct answer:
   E
 </details>
 
-## Q7.1
+## Q6.1
 
 Which program creates the following output?
 
@@ -376,7 +376,7 @@ Chose three correct answer:
   A,B,C
 </details>
 
-## Q7.1
+## Q6.2
 
 Which program creates the following output?
 
@@ -412,7 +412,7 @@ Chose three correct answer:
   A,B,C
 </details>
 
-## Q7.1
+## Q6.3
 
 Which program creates the following output?
 
@@ -448,7 +448,7 @@ Chose three correct answer:
   A,B,C
 </details>
 
-## Q8.1
+## Q7.1
 
 What type is the argument of the `color` command?
 
@@ -464,7 +464,7 @@ Chose one correct answer:
   A
 </details>
 
-## Q8.2
+## Q7.2
 
 What type is the argument of the `circle` command?
 
@@ -480,7 +480,7 @@ Chose one correct answer:
   C
 </details>
 
-## Q8.3
+## Q7.3
 
 What type is the argument of the `width` command?
 
@@ -496,7 +496,7 @@ Chose one correct answer:
   A
 </details>
 
-## Q8.4
+## Q7.4
 
 What type is the argument of the `clear` command?
 
