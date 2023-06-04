@@ -507,7 +507,7 @@ Chose three correct answer:
 - [ ] D:
 
     ```
-    print true 2
+    print true "2"
     ```
 
 <details>
