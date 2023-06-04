@@ -602,12 +602,234 @@ Chose one correct answer:
 
 ## Q5.1
 
-w1 := 
+Which drawing does this program create?
 
- what's the correct drawing output
+```evy
+c2 := "red"
+c1 := "blue"
+w1 := 2
+w2 := 5
 
-//// TODO Q numbering
+color c1
+width w1
+move 20 80
+line 80 80
 
+color c2
+move 20 60
+line 80 60
+
+width w2
+move 20 40
+line 80 40
+
+color c1
+move 20 20
+line 80 20
+```
+
+Chose one correct answer:
+
+- [ ]  A:  
+  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cca96011-5d13-4556-8517-a7aa07f48a56)
+- [ ]  B:  
+  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/dac42736-5ada-4817-8931-380fa68e7fee)
+- [ ]  C:  
+  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/45351bfd-d9ae-4224-8e9b-f5f4a0c20525)
+- [ ]  D:  
+  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/9f6aaa34-ef48-47db-af8f-c5b01b3ef074)
+- [ ]  E:  
+  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/911ba7fc-2d10-47ab-a60a-c9e66d78d455)
+
+<details>
+  <summary>Solution</summary>
+  B
+</details>
+
+## Q5.2
+
+Which drawing does this program create?
+
+```evy
+c2 := "red"
+c1 := "blue"
+w1 := 2
+w2 := 5
+
+color c1
+width w1
+move 20 80
+line 80 80
+
+width w2
+move 20 60
+line 80 60
+
+color c2
+move 20 40
+line 80 40
+
+width w1
+move 20 20
+line 80 20
+```
+
+Chose one correct answer:
+
+- [ ]  A:  
+  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cca96011-5d13-4556-8517-a7aa07f48a56)
+- [ ]  B:  
+  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/dac42736-5ada-4817-8931-380fa68e7fee)
+- [ ]  C:  
+  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/45351bfd-d9ae-4224-8e9b-f5f4a0c20525)
+- [ ]  D:  
+  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/9f6aaa34-ef48-47db-af8f-c5b01b3ef074)
+- [ ]  E:  
+  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/911ba7fc-2d10-47ab-a60a-c9e66d78d455)
+
+<details>
+  <summary>Solution</summary>
+  A
+</details>
+
+## Q5.3
+
+Which drawing does this program create?
+
+```evy
+c1 := "red"
+c2 := "blue"
+w1 := 2
+w2 := 5
+
+color c1
+width w1
+move 20 80
+line 80 80
+
+width w2
+move 20 60
+line 80 60
+
+color c2
+move 20 40
+line 80 40
+
+width w1
+move 20 20
+line 80 20
+```
+
+Chose one correct answer:
+
+- [ ]  A:  
+  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cca96011-5d13-4556-8517-a7aa07f48a56)
+- [ ]  B:  
+  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/dac42736-5ada-4817-8931-380fa68e7fee)
+- [ ]  C:  
+  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/45351bfd-d9ae-4224-8e9b-f5f4a0c20525)
+- [ ]  D:  
+  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/9f6aaa34-ef48-47db-af8f-c5b01b3ef074)
+- [ ]  E:  
+  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/911ba7fc-2d10-47ab-a60a-c9e66d78d455)
+
+<details>
+  <summary>Solution</summary>
+  C
+</details>
+
+## Q5.4
+
+Which drawing does this program create?
+
+```evy
+c1 := "red"
+c2 := "blue"
+w1 := 2
+w2 := 5
+
+color c1
+width w1
+move 20 80
+line 80 80
+
+width w2
+move 20 60
+line 80 60
+
+color c2
+move 20 20
+line 80 20
+
+width w1
+move 20 40
+line 80 40
+```
+
+Chose one correct answer:
+
+- [ ]  A:  
+  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cca96011-5d13-4556-8517-a7aa07f48a56)
+- [ ]  B:  
+  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/dac42736-5ada-4817-8931-380fa68e7fee)
+- [ ]  C:  
+  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/45351bfd-d9ae-4224-8e9b-f5f4a0c20525)
+- [ ]  D:  
+  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/9f6aaa34-ef48-47db-af8f-c5b01b3ef074)
+- [ ]  E:  
+  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/911ba7fc-2d10-47ab-a60a-c9e66d78d455)
+
+<details>
+  <summary>Solution</summary>
+  D
+</details>
+
+
+## Q5.5
+
+Which drawing does this program create?
+
+```evy
+c1 := "red"
+c2 := "blue"
+w1 := 2
+w2 := 5
+
+color c1
+width w1
+move 20 60
+line 80 60
+
+width w2
+move 20 80
+line 80 80
+
+color c2
+move 20 20
+line 80 20
+
+width w1
+move 20 40
+line 80 40
+```
+
+Chose one correct answer:
+
+- [ ]  A:  
+  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cca96011-5d13-4556-8517-a7aa07f48a56)
+- [ ]  B:  
+  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/dac42736-5ada-4817-8931-380fa68e7fee)
+- [ ]  C:  
+  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/45351bfd-d9ae-4224-8e9b-f5f4a0c20525)
+- [ ]  D:  
+  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/9f6aaa34-ef48-47db-af8f-c5b01b3ef074)
+- [ ]  E:  
+  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/911ba7fc-2d10-47ab-a60a-c9e66d78d455)
+
+<details>
+  <summary>Solution</summary>
+  E
+</details>
 
 ## Q6.1
 
