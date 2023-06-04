@@ -8,11 +8,11 @@ Evy has three **basic data types**: `string`, `num`, and `bool`.
 
 Here are some examples of valid and invalid values for each data type:
 
-| Type     | ✅ Valid values      | ❌ Invalid values                     |
-| -------- | -------------------- | ------------------------------------- |
-| `string` | `"abc"`, `"1"`, `""` | `'abc'`, `abc`, `"abc`, `"ab"c"`      |
-| `num`    | `123.45`, `-6`       | `+2`, `.2`, `"2"`, `1,000.3`, `1 000` |
-| `bool`   | `true`, `false`      | `"true"`                              |
+| Type     | ✅ Valid values       | ❌ Invalid values                     |
+| -------- | --------------------- | ------------------------------------- |
+| `string` | `"abc"`, `"1"`, `""`  | `'abc'`, `abc`, `"abc`, `"ab"c"`      |
+| `num`    | `123.45`, `-6`, `0.2` | `+2`, `.2`, `"2"`, `1,000.3`, `1 000` |
+| `bool`   | `true`, `false`       | `"true"`                              |
 
 ### Printing Different Data Types
 
