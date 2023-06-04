@@ -37,6 +37,11 @@ Chose one correct answer:
 - [ ] D: program errors
 - [ ] E: none of the above
 
+<details>
+  <summary>Solution</summary>
+  D
+</details>
+
 ## Q1.3
 
 What is the type of variable `s`?
