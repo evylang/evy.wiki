@@ -836,8 +836,48 @@ Chose one correct answer:
 
 ## Q6.1
 
-which program creates this output
+Which program creates the following output?
 
-# Q7.1 
+```
+true false
+```
+
+Chose three correct answer:
+
+- [ ] A: 
+
+    ```
+    x1 := true
+    x2 := false
+    print x1 x2
+    ```
+- [ ] B:
+
+    ```
+    b:bool
+    print "true" b
+    ```
+- [ ] C:
+
+    ```
+    x1:string
+    x1 = "true"
+    x2 := "false"
+    print x1 x2
+    ```
+- [ ] D:
+
+    ```
+    x1:string
+    x1 := "true"
+    x2 := false
+    print x1 x2
+    ```
+
+<details>
+  <summary>Solution</summary>
+  A,B,C
+</details>
+## Q7.1 
 
 which program creates this drawing
