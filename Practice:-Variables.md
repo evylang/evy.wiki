@@ -675,7 +675,6 @@ line 80 20
 
 Chose one correct answer:
 
-Chose one correct answer:
 - [ ]  A:  
   ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
 - [ ]  B:  
@@ -722,7 +721,6 @@ line 80 20
 
 Chose one correct answer:
 
-Chose one correct answer:
 - [ ]  A:  
   ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
 - [ ]  B:  
@@ -769,7 +767,6 @@ line 80 40
 
 Chose one correct answer:
 
-Chose one correct answer:
 - [ ]  A:  
   ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
 - [ ]  B:  
@@ -817,7 +814,6 @@ line 80 40
 
 Chose one correct answer:
 
-Chose one correct answer:
 - [ ]  A:  
   ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
 - [ ]  B:  
