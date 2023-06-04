@@ -874,6 +874,7 @@ Chose three correct answer:
   <summary>Solution</summary>
   A,B,C
 </details>
+
 ## Q7.1 
 
 which program creates this drawing
