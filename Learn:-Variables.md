@@ -32,7 +32,7 @@ abc 123 true
 For example, the following code will print `1 1 true true`:
 
 ```
-print "1", 1, "true", true
+print "1" 1 "true" true
 ```
 
 However, the data types are actually:
