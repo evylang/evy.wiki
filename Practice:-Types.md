@@ -340,6 +340,73 @@ Chose one correct answer:
   E
 </details>
 
+## Q5.4
+
+What does this program output?
+
+```evy
+print +1 "2"
+```
+
+Chose one correct answer:
+
+- [ ]  A:
+
+    ```
+    1 2
+    ```
+- [ ]  B:
+
+    ```
+    1 "2"
+    ```
+- [ ]  C:
+
+    ```
+    print 1 "2"
+    ```
+- [ ] E: program errors
+- [ ] F: none of the above
+
+<details>
+  <summary>Solution</summary>
+  E
+</details>
+
+## Q5.5
+
+What does this program output?
+
+```evy
+print "3" .5
+```
+
+Chose one correct answer:
+
+- [ ]  A:
+
+    ```
+    3 .5
+    ```
+- [ ]  B:
+
+    ```
+    "3" .5
+    ```
+- [ ]  C:
+
+    ```
+    print "3" .5
+    ```
+- [ ] E: program errors
+- [ ] F: none of the above
+
+<details>
+  <summary>Solution</summary>
+  E
+</details>
+
+
 ## Q6.1
 
 Which program creates the following output?
@@ -417,7 +484,7 @@ Chose three correct answer:
 Which program creates the following output?
 
 ```
-true false
+true 2
 ```
 
 Chose three correct answer:
@@ -425,22 +492,22 @@ Chose three correct answer:
 - [ ] A: 
 
     ```
-    print "true" false
+    print "true" 2
     ```
 - [ ] B:
 
     ```
-    print "true false"
+    print "tru 2"
     ```
 - [ ] C:
 
     ```
-    print true false
+    print true 2
     ```
 - [ ] D:
 
     ```
-    print "tru" false
+    print true 2
     ```
 
 <details>
