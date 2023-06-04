@@ -642,7 +642,7 @@ Chose one correct answer:
 
 <details>
   <summary>Solution</summary>
-  B
+  A
 </details>
 
 ## Q5.2
@@ -689,7 +689,7 @@ Chose one correct answer:
 
 <details>
   <summary>Solution</summary>
-  A
+  B
 </details>
 
 ## Q5.3
