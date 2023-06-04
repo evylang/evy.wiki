@@ -629,17 +629,16 @@ line 80 20
 ```
 
 Chose one correct answer:
-
 - [ ]  A:  
-  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cca96011-5d13-4556-8517-a7aa07f48a56)
+  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
 - [ ]  B:  
-  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/dac42736-5ada-4817-8931-380fa68e7fee)
+  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/d8bd2975-ee8f-4491-a63f-840bbfe2832b)
 - [ ]  C:  
-  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/45351bfd-d9ae-4224-8e9b-f5f4a0c20525)
+  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/5798e7a2-da2a-44c4-8b5b-32c0e2973585)
 - [ ]  D:  
-  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/9f6aaa34-ef48-47db-af8f-c5b01b3ef074)
+  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/2cef26be-848d-4703-8881-b17bf5e96559)
 - [ ]  E:  
-  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/911ba7fc-2d10-47ab-a60a-c9e66d78d455)
+  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/7121326d-fd18-4a80-a0bf-0019a00fcd86)
 
 <details>
   <summary>Solution</summary>
@@ -676,16 +675,17 @@ line 80 20
 
 Chose one correct answer:
 
+Chose one correct answer:
 - [ ]  A:  
-  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cca96011-5d13-4556-8517-a7aa07f48a56)
+  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
 - [ ]  B:  
-  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/dac42736-5ada-4817-8931-380fa68e7fee)
+  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/d8bd2975-ee8f-4491-a63f-840bbfe2832b)
 - [ ]  C:  
-  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/45351bfd-d9ae-4224-8e9b-f5f4a0c20525)
+  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/5798e7a2-da2a-44c4-8b5b-32c0e2973585)
 - [ ]  D:  
-  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/9f6aaa34-ef48-47db-af8f-c5b01b3ef074)
+  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/2cef26be-848d-4703-8881-b17bf5e96559)
 - [ ]  E:  
-  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/911ba7fc-2d10-47ab-a60a-c9e66d78d455)
+  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/7121326d-fd18-4a80-a0bf-0019a00fcd86)
 
 <details>
   <summary>Solution</summary>
@@ -722,21 +722,21 @@ line 80 20
 
 Chose one correct answer:
 
+Chose one correct answer:
 - [ ]  A:  
-  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cca96011-5d13-4556-8517-a7aa07f48a56)
+  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
 - [ ]  B:  
-  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/dac42736-5ada-4817-8931-380fa68e7fee)
+  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/d8bd2975-ee8f-4491-a63f-840bbfe2832b)
 - [ ]  C:  
-  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/45351bfd-d9ae-4224-8e9b-f5f4a0c20525)
+  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/5798e7a2-da2a-44c4-8b5b-32c0e2973585)
 - [ ]  D:  
-  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/9f6aaa34-ef48-47db-af8f-c5b01b3ef074)
+  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/2cef26be-848d-4703-8881-b17bf5e96559)
 - [ ]  E:  
-  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/e6999e04-bb88-4076-9cd2-e896269d4c44)
+  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/7121326d-fd18-4a80-a0bf-0019a00fcd86)
 
 <details>
   <summary>Solution</summary>
   C
-
 </details>
 
 ## Q5.4
@@ -769,16 +769,17 @@ line 80 40
 
 Chose one correct answer:
 
+Chose one correct answer:
 - [ ]  A:  
-  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cca96011-5d13-4556-8517-a7aa07f48a56)
+  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
 - [ ]  B:  
-  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/dac42736-5ada-4817-8931-380fa68e7fee)
+  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/d8bd2975-ee8f-4491-a63f-840bbfe2832b)
 - [ ]  C:  
-  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/45351bfd-d9ae-4224-8e9b-f5f4a0c20525)
+  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/5798e7a2-da2a-44c4-8b5b-32c0e2973585)
 - [ ]  D:  
-  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/9f6aaa34-ef48-47db-af8f-c5b01b3ef074)
+  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/2cef26be-848d-4703-8881-b17bf5e96559)
 - [ ]  E:  
-  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/911ba7fc-2d10-47ab-a60a-c9e66d78d455)
+  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/7121326d-fd18-4a80-a0bf-0019a00fcd86)
 
 <details>
   <summary>Solution</summary>
@@ -816,16 +817,17 @@ line 80 40
 
 Chose one correct answer:
 
+Chose one correct answer:
 - [ ]  A:  
-  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cca96011-5d13-4556-8517-a7aa07f48a56)
+  ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
 - [ ]  B:  
-  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/dac42736-5ada-4817-8931-380fa68e7fee)
+  ![lines-2](https://github.com/foxygoat/evy/assets/1596871/d8bd2975-ee8f-4491-a63f-840bbfe2832b)
 - [ ]  C:  
-  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/45351bfd-d9ae-4224-8e9b-f5f4a0c20525)
+  ![lines-3](https://github.com/foxygoat/evy/assets/1596871/5798e7a2-da2a-44c4-8b5b-32c0e2973585)
 - [ ]  D:  
-  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/9f6aaa34-ef48-47db-af8f-c5b01b3ef074)
+  ![lines-4](https://github.com/foxygoat/evy/assets/1596871/2cef26be-848d-4703-8881-b17bf5e96559)
 - [ ]  E:  
-  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/911ba7fc-2d10-47ab-a60a-c9e66d78d455)
+  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/7121326d-fd18-4a80-a0bf-0019a00fcd86)
 
 <details>
   <summary>Solution</summary>
