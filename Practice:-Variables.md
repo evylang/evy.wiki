@@ -731,11 +731,12 @@ Chose one correct answer:
 - [ ]  D:  
   ![lines-4](https://github.com/foxygoat/evy/assets/1596871/9f6aaa34-ef48-47db-af8f-c5b01b3ef074)
 - [ ]  E:  
-  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/911ba7fc-2d10-47ab-a60a-c9e66d78d455)
+  ![lines-5](https://github.com/foxygoat/evy/assets/1596871/e6999e04-bb88-4076-9cd2-e896269d4c44)
 
 <details>
   <summary>Solution</summary>
   C
+
 </details>
 
 ## Q5.4
