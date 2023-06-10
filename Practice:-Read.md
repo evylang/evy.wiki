@@ -53,3 +53,6 @@ Chose one correct answer:
 
 
 TBD: error cases
+
+
+testing inline `x = 4` and for ruby `x = 4`{:.ruby}
