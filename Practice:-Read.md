@@ -51,8 +51,4 @@ Chose one correct answer:
   C
 </details>
 
-
 TBD: error cases
-
-
-testing inline `x = 4` and for ruby `x = 4`{:.ruby}
