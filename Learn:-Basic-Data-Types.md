@@ -1,5 +1,3 @@
-## Basic Data Types
-
 Evy has three **basic data types**: `string`, `num`, and `bool`.
 
 * `string`: **strings** are sequences of characters enclosed in quotation marks, such as `"Hello World!"`.
