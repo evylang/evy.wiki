@@ -13,7 +13,7 @@
 
 ### Unit 2: Types and Variables
 
-1. [Learn: Basic Data Types](https://github.com/foxygoat/evy/wiki/Learn:-/Learn:-Basic-Data-Types)
+1. [Learn: Basic Data Types](https://github.com/foxygoat/evy/wiki/Learn:-Basic-Data-Types)
 2. [Practise: Basic Data Types 👈](https://github.com/foxygoat/evy/wiki/Practice:-Basic-Data-Types)
 3. [Learn: Variables](https://github.com/foxygoat/evy/wiki/Learn:-/Learn:-Variables)
 4. [Practise: Variables 👈](https://github.com/foxygoat/evy/wiki/Practice:-Variables)
