@@ -160,7 +160,8 @@ move 10 50
 line 90 50
 ```
 It is meant to create the following drawing:  
-![star](https://github.com/foxygoat/evy/assets/1596871/d5c8cf50-05b1-4bcc-9dbb-687b297ccf0f)
+
+<img width="500" alt="star" src="https://github.com/foxygoat/evy/assets/1596871/d5c8cf50-05b1-4bcc-9dbb-687b297ccf0f">
 
 Sadly, the last two lines of the program got lost.  
 Choose two correct ways to complete the program
