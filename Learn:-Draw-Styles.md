@@ -1,4 +1,4 @@
-We have already learned how to create shapes with the Evy drawing commands `move`, `line`, `rect`, `circle` and `color`. We will now learn how to style these shapes with `color`, `width`, `clear` and use the helper `grid`.
+We have already learned how to create basic shapes with the Evy drawing commands  `move`, `line`, `rect` and `circle`. We will now learn how to style these shapes with the `color`, `width`, `clear`, and `grid` commands.
 
 ### `color`
 
@@ -23,33 +23,24 @@ circle 10</pre>
   </tr>
 </table>
 
-### `grid`
+### `width`
 
-The `grid` command  is a helper function that draws a thin, gray grid that is parallel to the x and y axes, with each grid line spaced 10 units apart. This can be useful for understanding the different positions on the canvas.
-
-Here are two simple programs that demonstrate the difference between using grid and not using it:
+The `width` command sets the thickness of the line drawn by the pen.
+The following code will draw a series of lines of different thicknesses:
 
 <table>
   <tr>
     <td>
       <pre >
-color "red"
-move 50 50
-circle 30</pre>
+width 10
+line 30 30
+width 1
+line 60 60
+width 0.1
+line 90 90</pre>
     </td>
     <td>
-      <img width="250" alt="canvas with red circle" src="https://github.com/foxygoat/evy/assets/1596871/193ec0e4-7ab8-46b2-a153-f084075bd63d">
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <pre >
-color "red"
-move 50 50
-circle 30</pre>
-    </td>
-    <td>
-      <img width="250" alt="canvas with red circle and grid" src="https://github.com/foxygoat/evy/assets/1596871/447096c4-73be-4094-b0a1-c0bf7a72e231">
+      <img width="250" alt="diagonal lines with varying thickness" src="https://github.com/foxygoat/evy/assets/1596871/114a3628-c3bc-4a51-b13a-505a93556d45">
     </td>
   </tr>
 </table>
@@ -89,29 +80,33 @@ clear "green"</pre>
   </tr>
 </table>
 
-### `width`
+### `grid`
 
-The `width` command sets the thickness of the line drawn by the pen.
-The following code will draw a series of lines of different thicknesses:
+The `grid` command  is a helper function that draws a thin, gray grid that is parallel to the x and y axes, with each grid line spaced 10 units apart. This can be useful for understanding the different positions on the canvas.
+
+Here are two simple programs that demonstrate the difference between using grid and not using it:
 
 <table>
   <tr>
     <td>
       <pre >
-move 45 90
-line 45 80
-width 0.5
-line 45 70
-width 1
-line 45 60
-width 5
-line 45 50
-width 10
-line 45 30
-</pre>
+color "red"
+move 50 50
+circle 30</pre>
     </td>
     <td>
-      <img width="250" alt="vertical lines with varying thickness" src="https://github.com/foxygoat/evy/assets/1596871/56002b98-7cb3-47ce-b17c-51382d0873b3">
+      <img width="250" alt="canvas with red circle" src="https://github.com/foxygoat/evy/assets/1596871/193ec0e4-7ab8-46b2-a153-f084075bd63d">
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <pre >
+color "red"
+move 50 50
+circle 30</pre>
+    </td>
+    <td>
+      <img width="250" alt="canvas with red circle and grid" src="https://github.com/foxygoat/evy/assets/1596871/447096c4-73be-4094-b0a1-c0bf7a72e231">
     </td>
   </tr>
 </table>
@@ -120,7 +115,7 @@ line 45 30
 ### Summary
 
 - `color s` sets the color of the drawing pen.
-- `grid` draws a thin, gray grid that is parallel to the x and y axes, with each grid line spaced 10 units apart.
-- `clear`, `clear s` clears the drawing area, optionally setting it to a given color.
 - `width n` sets the width of the drawing pen to `n` units.
+- `clear`, `clear s` clears the drawing area, optionally setting it to a given color.
+- `grid` draws a thin, gray grid that is parallel to the x and y axes, with each grid line spaced 10 units apart.
 
