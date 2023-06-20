@@ -122,43 +122,45 @@ Chose one correct answer:
 Consider the following program:
 
 ```evy
-color "gold"
+color "purple"
 width 1
 move 50 10
 line 50 90
 
-color "orange"
+color "blue"
 move 50 10
 line 40 50
 line 50 90
 line 60 50
 line 50 10
 
-color "darkorange"
+color "forestgreen"
 move 50 20
 line 30 50
 line 50 80
 line 70 50
 line 50 20
 
-color "orangered"
+color "gold"
 move 50 30
 line 20 50
 line 50 70
 line 80 50
 line 50 30
 
-color "red"
+color "orange"
 move 50 40
 line 10 50
 line 50 60
 line 90 50
 line 50 40
 
-color "brown"
+color "red"
+move 10 50
+line 90 50
 ```
 It is meant to create the following drawing:  
-![star](https://github.com/foxygoat/evy/assets/1596871/6039ae2b-4f5c-4273-9956-2a047a3e0d89)
+![star](https://github.com/foxygoat/evy/assets/1596871/d5c8cf50-05b1-4bcc-9dbb-687b297ccf0f)
 
 Sadly, the last two lines of the program got lost.  
 Choose two correct ways to complete the program
