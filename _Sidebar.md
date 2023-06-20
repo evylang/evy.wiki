@@ -15,7 +15,7 @@
 
 1. [Learn: Basic Data Types](https://github.com/foxygoat/evy/wiki/Learn:-Basic-Data-Types)
 2. [Practise: Basic Data Types 👈](https://github.com/foxygoat/evy/wiki/Practice:-Basic-Data-Types)
-3. [Learn: Variables](https://github.com/foxygoat/evy/wiki/Learn:-/Learn:-Variables)
+3. [Learn: Variables](https://github.com/foxygoat/evy/wiki/Learn:-Variables)
 4. [Practise: Variables 👈](https://github.com/foxygoat/evy/wiki/Practice:-Variables)
-5. [Learn: Read](https://github.com/foxygoat/evy/wiki/Learn:-/Learn:-Read)
+5. [Learn: Read](https://github.com/foxygoat/evy/wiki/Learn:-Read)
 6. [Practise: Read 👈](https://github.com/foxygoat/evy/wiki/Practice:-Read)
