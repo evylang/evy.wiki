@@ -4,7 +4,7 @@ The argument must be surrounded by quotation or talking marks `"`.
 For example, the following code will print the word `Hello` to the screen:
 
 ```
-print "Hello"
+✅ print "Hello"
 ```
 
 `"Hello"` is the argument to `print`.
