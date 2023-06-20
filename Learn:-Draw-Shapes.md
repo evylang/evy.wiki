@@ -1,6 +1,6 @@
 ## Drawing commands
 
-Evy has many commands that can be used to create drawings. We will start by looking at `grid`, `move`, `line`, `rect`, `circle` and `color`. You can explore more drawing commands such as `text`, `poly` and more on the [Evy website](https://evy.dev/).
+Evy has many commands that can be used to make drawings. We will start by creating shapes with `move`, `line`, `rect`, `circle` and `color`. 
 
 ### `move`
 
@@ -202,8 +202,4 @@ line 45 30
 - `line x y ` draws a line from the current position of the pen to the specified coordinates `x y`.
 - `rect w h` draws a rectangle with the specified width `w` and height `h`.
 - `circle r` draws a circle at the current position of the pen with the given radius `r`.
-- `color s` sets the color of the drawing pen.
-- `grid` draws a thin, gray grid that is parallel to the x and y axes, with each grid line spaced 10 units apart.
-- `clear`, `clear s` clears the drawing area, optionally setting it to a given color.
-- `width n` sets the width of the drawing pen to `n` units.
 
