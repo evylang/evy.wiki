@@ -1,5 +1,3 @@
-## Drawing commands
-
 Evy has many commands that can be used to make drawings. We will start by creating shapes with `move`, `line`, `rect`, `circle` and `color`. 
 
 ### `move`
