@@ -122,6 +122,8 @@ Chose one correct answer:
 Consider the following program:
 
 ```evy
+grid
+
 color "purple"
 width 1
 move 50 10
@@ -158,8 +160,7 @@ line 50 40
 color "red"
 ```
 It is meant to create the following drawing:  
-
-<img width="500" alt="star" src="https://github.com/foxygoat/evy/assets/1596871/d5c8cf50-05b1-4bcc-9dbb-687b297ccf0f">
+<img width="500" alt="star" src="https://github.com/foxygoat/evy/assets/1596871/2cb13bb0-79f5-4d0c-a70b-45f07dcb5c1a">
 
 Sadly, the last two lines of the program got lost.  
 Choose two correct ways to complete the program
