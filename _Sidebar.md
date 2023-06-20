@@ -7,7 +7,7 @@
 3. [Learn: Print](https://github.com/foxygoat/evy/wiki/Learn:-Print)
 4. [Practise: Print 👈](https://github.com/foxygoat/evy/wiki/Practice:-Print)
 5. [Learn: Canvas](https://github.com/foxygoat/evy/wiki/Learn:-Canvas)
-7. [Learn: Draw](https://github.com/foxygoat/evy/wiki/Learn:-Draw)
+7. [Learn: Draw Shapes](https://github.com/foxygoat/evy/wiki/Learn:-Draw-Shapes)
 8. [Practise: Draw 👈](https://github.com/foxygoat/evy/wiki/Practice:-Draw)
 
 ### Unit 2: Types and Variables
