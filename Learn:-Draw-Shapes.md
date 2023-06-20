@@ -12,14 +12,14 @@ move 20 40
 line 50 50</pre>
     </td>
     <td>
-      <img width="250" alt="canvas with line" src="https://github.com/foxygoat/evy/assets/1596871/eacc92ad-caca-429e-b7a4-0c9090cec263">
+      <img width="250" alt="canvas with line" src="https://github.com/foxygoat/evy/assets/1596871/97a4d9be-d977-44fe-a051-b0a8886448de">
     </td>
   </tr>
 </table>
 
 We use the `move` command to set the pen to position `20 40`. Then, we use the `line` command to draw a line to position `50 50`. This draws a line from the bottom left corner of the canvas to the center of the canvas. 
 
-Note, this and all following images are created with [evy code](https://evy.dev/#content=H4sIAAAAAAAAE0WNOw7CMBAF+z3FamuKhNhNWiTuYewNWWFnkWMIH3F3rBAJ6TUzxTwf2WWkZZTCBF6jVjrFW4VFQhmxhaR3xn2DpoEoE6Nt6gDOWQIMOhV8z/Li3uDgksRnT0fJDg8aeIdJJ52vzjN9/nHnL/SrtgY7A4UfBWl92LyxaLvNr3cEXx0DCcCpAAAA).
+Note, this and all following images are created with [evy code](https://evy.dev/#content=H4sIAAAAAAAAE0WOzWoDMQyE73qKQRBoobTaxHvJtZD3cL3arInXCl6n6Q999zo/tDA6zDAavpDUF/B5ilWZgiVr7i2dmjnHoU7oaLZ3xVrghFLMil6aiPYlDrTUYgcFT0t6kEH36ERWaHppndUj0xhTAmfLf4PyvL5NCoSKhnr5uRzRaLnie4lfunUY/RzT55Z3sXi82qBPmC3bcvRB+ecf1YcD3wY7h42jqh8VfOW9565Hv7nnV3imX/Rq+cr3AAAA).
 
 ### `line`
 
@@ -35,7 +35,7 @@ line 80 40
 line 20 40</pre>
     </td>
     <td>
-      <img width="250" alt="canvas with triangle and grid" src="https://github.com/foxygoat/evy/assets/1596871/d642301e-8a2c-4d11-b217-9b40582829f6">
+      <img width="250" alt="canvas with triangle and grid" src="https://github.com/foxygoat/evy/assets/1596871/8b176582-3a43-4c4b-8a61-254a66d43086">
     </td>
   </tr>
 </table>
@@ -53,7 +53,7 @@ rect 10 20
 rect 30 10</pre>
     </td>
     <td>
-      <img width="250" alt="canvas with rectangles and grid" src="https://github.com/foxygoat/evy/assets/1596871/85e3093a-3f51-4dc9-9556-ef59ab1ea966">
+      <img width="250" alt="canvas with rectangles and grid" src="https://github.com/foxygoat/evy/assets/1596871/accaba85-18c6-4015-be73-eb5a6e174b91">
     </td>
   </tr>
 </table>
