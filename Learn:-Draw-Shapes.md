@@ -12,14 +12,14 @@ move 20 40
 line 50 50</pre>
     </td>
     <td>
-      <img width="250" alt="canvas with line" src="https://github.com/foxygoat/evy/assets/1596871/82017114-9433-466a-9ade-ee76b29fd303">
+      <img width="250" alt="canvas with line" src="https://github.com/foxygoat/evy/assets/1596871/eacc92ad-caca-429e-b7a4-0c9090cec263">
     </td>
   </tr>
 </table>
 
 We use the `move` command to set the pen to position `20 40`. Then, we use the `line` command to draw a line to position `50 50`. This draws a line from the bottom left corner of the canvas to the center of the canvas. 
 
-Note, this and all following images are created with [evy code](https://evy.dev/#content=H4sIAAAAAAAAEzWOzQqDMBCE7/sUy4LQQqGxxotXoe+RmlUXols0rf2h795gLXyXmcN80wR2E9LSS2SCRoOmdAm3FBbxscccBr0zngxaA0FGxtIkALpJPLQ6RnzP8uLKYusGCc+KzjI5rNXzAQcddb66hunzH+/nsDOeO8yNyTBxTHPZnn6e3GJhIfIjIq3OrbcllsXWrwcIvloWqpG7AAAA).
+Note, this and all following images are created with [evy code](https://evy.dev/#content=H4sIAAAAAAAAE0WNOw7CMBAF+z3FamuKhNhNWiTuYewNWWFnkWMIH3F3rBAJ6TUzxTwf2WWkZZTCBF6jVjrFW4VFQhmxhaR3xn2DpoEoE6Nt6gDOWQIMOhV8z/Li3uDgksRnT0fJDg8aeIdJJ52vzjN9/nHnL/SrtgY7A4UfBWl92LyxaLvNr3cEXx0DCcCpAAAA).
 
 ### `line`
 
