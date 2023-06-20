@@ -133,6 +133,69 @@ circle 30</pre>
   </tr>
 </table>
 
+### `clear`
+
+The `clear` command clears the canvas.
+
+<table>
+  <tr>
+    <td>
+      <pre >
+move 50 50
+circle 30
+clear
+rect 5 40</pre>
+    </td>
+    <td>
+      <img width="250" alt="canvas with single rectangle" src="https://github.com/foxygoat/evy/assets/1596871/b3c62bf4-38db-485d-b218-369bf9673db4">
+    </td>
+  </tr>
+</table>
+
+Optionally, you can specify a color to clear the canvas to. In the following example, the canvas is cleared to green:
+
+<table>
+  <tr>
+    <td>
+      <pre >
+move 50 50
+circle 10
+clear "green"</pre>
+    </td>
+    <td>
+      <img width="250" alt="empty canvas with green background" src="https://github.com/foxygoat/evy/assets/1596871/13d9d457-59dd-401b-b6d7-a17ec5fa7235">
+    </td>
+  </tr>
+</table>
+
+### `width`
+
+The `width` command sets the thickness of the line drawn by the pen.
+The following code will draw a series of lines of different thicknesses:
+
+<table>
+  <tr>
+    <td>
+      <pre >
+move 45 90
+line 45 80
+width 0.5
+line 45 70
+width 1
+line 45 60
+width 5
+line 45 50
+width 10
+line 45 30
+</pre>
+    </td>
+    <td>
+      <img width="250" alt="vertical lines with varying thickness" src="https://github.com/foxygoat/evy/assets/1596871/56002b98-7cb3-47ce-b17c-51382d0873b3">
+    </td>
+  </tr>
+</table>
+
+
 ### Summary
 
 - `move x y` sets the position of the drawing pen.
@@ -141,4 +204,6 @@ circle 30</pre>
 - `circle r` draws a circle at the current position of the pen with the given radius `r`.
 - `color s` sets the color of the drawing pen.
 - `grid` draws a thin, gray grid that is parallel to the x and y axes, with each grid line spaced 10 units apart.
+- `clear`, `clear s` clears the drawing area, optionally setting it to a given color.
+- `width n` sets the width of the drawing pen to `n` units.
 
