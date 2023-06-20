@@ -156,8 +156,6 @@ line 90 50
 line 50 40
 
 color "red"
-move 10 50
-line 90 50
 ```
 It is meant to create the following drawing:  
 
