@@ -179,7 +179,7 @@ Chose one correct answer:
   D
 </details>
 
-## Q2.2
+## Q2.4
 
 What is the type of variable `s`?
 
