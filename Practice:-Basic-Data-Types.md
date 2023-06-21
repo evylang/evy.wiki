@@ -512,7 +512,7 @@ Chose three correct answer:
 
 <details>
   <summary>Solution</summary>
-  A,B,C
+  A,C,D
 </details>
 
 ## Q7.1
@@ -560,12 +560,12 @@ Chose one correct answer:
 
 <details>
   <summary>Solution</summary>
-  A
+  C
 </details>
 
 ## Q7.4
 
-What type is the argument of the `clear` command?
+What type is the argument of the `clear` command if there is one given?
 
 Chose one correct answer:
 
