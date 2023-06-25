@@ -881,7 +881,7 @@ Which program creates this drawing ?
 
 <img width="400" alt="squares" src="https://github.com/foxygoat/evy/assets/1596871/681319a3-61d9-4435-baa8-8376ae6096fb">
 
-Chose three correct answer:
+Chose two correct answer:
 
 - [ ] A: 
 
@@ -904,14 +904,6 @@ Chose three correct answer:
 - [ ] C:
 
     ```
-    x1:string
-    x1 = "true"
-    x2 := "false"
-    print x1 x2
-    ```
-- [ ] D:
-
-    ```
     w := 10
     move 30 30
     rect w w
@@ -920,7 +912,7 @@ Chose three correct answer:
     move 0 0
     rect w w
     ```
-- [ ] E:
+- [ ] D:
 
     ```
     w := 10
@@ -932,5 +924,189 @@ Chose three correct answer:
 
 <details>
   <summary>Solution</summary>
-  B,C,D
+  B,C
 </details>
+
+## Q7.2 
+
+Which program creates this drawing ?
+
+<img width="400" alt="squares" src="https://github.com/foxygoat/evy/assets/1596871/fa79c1fb-6d5d-46f1-aacb-814e7ff9851b">
+
+Chose two correct answer:
+
+- [ ] A: 
+
+    ```
+    w1 := 20
+    w2 := 40
+    rect w1 w1
+    rect w2 w2
+    rect w1 w1
+    ```
+- [ ] B:
+
+    ```
+    w := 20
+    rect w w
+    w = 40
+    rect w w
+    w := 20
+    rect w w
+    ```
+- [ ] C:
+
+    ```
+    w1 := 40
+    w2 := 20
+    rect w1 w1
+    rect w2 w2
+    rect w1 w1
+    ```
+- [ ] D:
+
+    ```
+    w := 20
+    rect w w
+    w = 40
+    rect w w
+    w := 20
+    rect w w
+    ```
+
+<details>
+  <summary>Solution</summary>
+  A,B
+</details>
+
+## Q7.3 
+
+Which program creates this drawing ?
+
+<img width="400" alt="lines" src="https://github.com/foxygoat/evy/assets/1596871/2506ba1f-ccfc-4f66-8cbb-855ea2224f1f">
+
+Chose two correct answer:
+
+- [ ] A: 
+
+    ```
+    c := "red"
+    c2 := "black"
+    width 2
+    color c2
+    line 30 60
+    color c
+    line 60 20
+    line 90 90
+    ```
+- [ ] B:
+
+    ```
+    c := "red"
+    c2 := "black"
+    width 2
+    color c2
+    line 30 60
+    color c
+    line 60 20
+    color c2
+    line 90 90
+    ```
+- [ ] C:
+
+    ```
+    c := "red"
+    c2 := "black"
+    width 2
+    color c2
+    line 30 60
+    move 90 90
+    line 60 20
+    color c
+    line 30 60
+    ```
+- [ ] D:
+
+    ```
+    c := "red"
+    c2 := "black"
+    width 2
+    color c2
+    line 30 60
+    move 90 90
+    line 60 20
+    color c
+    line 30 50
+    ```
+
+<details>
+  <summary>Solution</summary>
+  A,B
+</details>
+
+## Q7.4
+
+Which program creates this drawing ?
+
+<img width="400" alt="circles" src="https://github.com/foxygoat/evy/assets/1596871/46622bd4-3660-413c-8ff0-eeb0d0a90581">
+
+Chose two correct answer:
+
+- [ ] A: 
+
+    ```
+    c := "red"
+    c2 := "black"
+    p2 := 70
+    move 70 50
+    color c
+    circle 30
+    move p2 50
+    color c2
+    circle 30
+    ```
+- [ ] B:
+
+    ```
+    c := "red"
+    c2 := "black"
+    move 70 50
+    color c
+    circle 30
+    move 30 50
+    color c2
+    circle 30
+    ```
+- [ ] C:
+
+    ```
+    x := 70
+    r := 30
+    move x 50
+    color "red"
+    circle r
+    move r 50
+    color "black"
+    circle r
+    ```
+- [ ] D:
+
+    ```
+    x := 70
+    r := 30
+    move x 50
+    color "red"
+    circle r
+    move x 50
+    color "black"
+    circle r
+    ```
+
+<details>
+  <summary>Solution</summary>
+  B,C
+</details>
+
+## Q8.1 
+
+TBD: add the missing line of code.
