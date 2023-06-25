@@ -19,3 +19,5 @@
 4. [Practise: Variables 👈](https://github.com/foxygoat/evy/wiki/Practice:-Variables)
 5. [Learn: Read](https://github.com/foxygoat/evy/wiki/Learn:-Read)
 6. [Practise: Read 👈](https://github.com/foxygoat/evy/wiki/Practice:-Read)
+7. [Learn: String Functions](https://github.com/foxygoat/evy/wiki/Learn:-String-Functions)
+8. [Practise: String Functions 👈](https://github.com/foxygoat/evy/wiki/Practice:-String-Functions)
