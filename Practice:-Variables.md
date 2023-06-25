@@ -1109,4 +1109,45 @@ Chose two correct answer:
 
 ## Q8.1 
 
-TBD: add the missing line of code.
+Add the missing line of code to create the output below:
+
+```evy
+a := "abc"
+b:num
+// --- missing line of code goes here ---
+print a b
+```
+
+Output
+```
+abc 2.4
+```
+
+Missing line of code
+```
+```
+
+## Q8.2 
+
+Add the missing line of code to create the output below:
+
+```evy
+a := "abc"
+b := 2.4
+
+// --- missing line of code goes here ---
+print a b
+```
+
+Output
+```
+abc 2.4
+```
+
+Missing line of code
+```
+```
+<details>
+  <summary>Solution</summary>
+  
+</details>
