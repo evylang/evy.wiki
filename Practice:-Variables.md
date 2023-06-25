@@ -877,4 +877,60 @@ Chose three correct answer:
 
 ## Q7.1 
 
-which program creates this drawing
+Which program creates this drawing ?
+
+<img width="400" alt="squares" src="https://github.com/foxygoat/evy/assets/1596871/681319a3-61d9-4435-baa8-8376ae6096fb">
+
+Chose three correct answer:
+
+- [ ] A: 
+
+    ```
+    w := 30
+    w2 := 10
+    rect w w
+    rect w w
+    rect w2 w2    
+    ```
+- [ ] B:
+
+    ```
+    w := 30
+    w2 := 10
+    rect w w
+    rect w2 w2
+    rect w w    
+    ```
+- [ ] C:
+
+    ```
+    x1:string
+    x1 = "true"
+    x2 := "false"
+    print x1 x2
+    ```
+- [ ] D:
+
+    ```
+    w := 10
+    move 30 30
+    rect w w
+    w = 30
+    rect w w
+    move 0 0
+    rect w w
+    ```
+- [ ] E:
+
+    ```
+    w := 10
+    w2 = 30
+    rect w2 w2
+    rect w w
+    rect w2 w2
+    ```
+
+<details>
+  <summary>Solution</summary>
+  B,C,D
+</details>
