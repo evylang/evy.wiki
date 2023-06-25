@@ -235,7 +235,7 @@ print s
 Chose one correct answer:
 
 - [ ] A: `bool`
-- [ ] B: `3`
+- [ ] B: `true`
 - [ ] C: `string`
 - [ ] D: program errors
 - [ ] E: none of the above
