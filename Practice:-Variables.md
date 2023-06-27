@@ -838,7 +838,7 @@ Which program creates the following output?
 true false
 ```
 
-Chose three correct answer:
+Chose three correct answers:
 
 - [ ] A: 
 
@@ -951,7 +951,7 @@ Chose two correct answer:
     rect w w
     w = 40
     rect w w
-    w := 20
+    w = 20
     rect w w
     ```
 - [ ] C:
