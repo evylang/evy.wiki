@@ -52,3 +52,11 @@ Chose one correct answer:
 </details>
 
 TBD: error cases
+
+
+Write a program that echos the input 3 times.
+
+Write a program that reads a colour and prints a 60 diameter circle in Center of canvas with colour.
+
+Same as above. Read 2 colours, one for background, one for circle.
+
