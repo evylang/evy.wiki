@@ -875,6 +875,139 @@ Chose three correct answers:
   A,B,C
 </details>
 
+## Q6.2
+
+Which program creates the following output?
+
+```
+1 0
+```
+
+Chose three correct answers:
+
+- [ ] A: 
+
+    ```
+    x1:num
+    x2 := 1
+    print x1 x2
+    ```
+- [ ] B:
+
+    ```
+    x2:num
+    x1 := 1
+    print x1 x2
+    ```
+- [ ] C:
+
+    ```
+    x1 := "1"
+    x2 := 0
+    print x1 x2
+    ```
+- [ ] D:
+
+    ```
+    x1 := "1"
+    x2:num
+    print x1 x2
+    ```
+
+<details>
+  <summary>Solution</summary>
+  B,C,D
+</details>
+
+## Q6.3
+
+Which program creates the following output?
+
+```
+0 false
+```
+
+Chose three correct answers:
+
+- [ ] A: 
+
+    ```
+    x1:num
+    x2 := false
+    print x1 x2
+    ```
+- [ ] B:
+
+    ```
+    x1:num
+    x2:bool
+    print x1 x2
+    ```
+- [ ] C:
+
+    ```
+    x1:num
+    x2 := " false "
+    print x1 x2
+    ```
+- [ ] D:
+
+    ```
+    x1:num
+    x2 := "false"
+    print x1 x2
+    ```
+
+<details>
+  <summary>Solution</summary>
+  A,B,D
+</details>
+
+## Q6.4
+
+Which program creates the following output?
+
+```
+0 true
+```
+
+Chose three correct answers:
+
+- [ ] A: 
+
+    ```
+    x1:num
+    x2 := true
+    print x1 x2
+    ```
+- [ ] B:
+
+    ```
+    x1:num
+    x2:bool
+    print x1 x2
+    ```
+- [ ] C:
+
+    ```
+    x1:num
+    x2 := "true"
+    print x1 x2
+    ```
+- [ ] D:
+
+    ```
+    x1 := "0"
+    x2 := "true"
+    print x1 x2
+    ```
+
+<details>
+  <summary>Solution</summary>
+  A,C,D
+</details>
+
+
 ## Q7.1 
 
 Which program creates this drawing ?
