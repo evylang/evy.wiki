@@ -1125,6 +1125,7 @@ abc 2.4
 
 Missing line of code
 ```
+b = 2.4
 ```
 
 ## Q8.2 
@@ -1152,3 +1153,58 @@ a := "abc"
 ```
   
 </details>
+
+## Q8.3
+
+Add the missing line of code to create the output below:
+
+```evy
+a:string
+a = "abc"
+// --- missing line of code goes here ---
+print a b
+```
+
+Output
+```
+abc 2.4
+```
+
+Missing line of code
+```
+```
+<details>
+  <summary>Solution</summary>
+```
+a = "abc"
+```
+  
+</details>
+
+## Q8.4
+
+Add the missing line of code to create the output below:
+
+```evy
+
+b := 2.4
+// --- missing line of code goes here ---
+print a b
+```
+
+Output
+```
+abc 2.4
+```
+
+Missing line of code
+```
+```
+<details>
+  <summary>Solution</summary>
+```
+a := "abc"
+```
+  
+</details>
+
