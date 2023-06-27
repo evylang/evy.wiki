@@ -1132,9 +1132,7 @@ Missing line of code
 Add the missing line of code to create the output below:
 
 ```evy
-a := "abc"
 b := 2.4
-
 // --- missing line of code goes here ---
 print a b
 ```
@@ -1149,5 +1147,8 @@ Missing line of code
 ```
 <details>
   <summary>Solution</summary>
+```
+a := "abc"
+```
   
 </details>
