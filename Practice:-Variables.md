@@ -1125,8 +1125,16 @@ abc 2.4
 
 Missing line of code
 ```
+```
+
+<details>
+  <summary>Solution</summary>
+
+```
 b = 2.4
 ```
+</details>
+
 
 ## Q8.2 
 
