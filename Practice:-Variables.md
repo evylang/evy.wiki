@@ -1041,7 +1041,7 @@ Chose two correct answer:
 
 <details>
   <summary>Solution</summary>
-  A,B
+  B,C
 </details>
 
 ## Q7.4
