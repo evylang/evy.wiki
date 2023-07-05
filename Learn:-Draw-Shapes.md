@@ -42,7 +42,7 @@ line 20 40</pre>
 
 ### `rect`
 
-The `rect` command draws a rectangle with the given width and height at the pen's current position. If the pen is currently at position `50 50`, and you type `rect 10 20`, the program will draw a rectangle with width 10 and height 20, and then move the pen to position `60 70`.
+The `rect` command draws a rectangle with the given width and height at the pen's current position. If the pen is currently at position `50 50`, and you type `rect 10 20`, the program will draw a rectangle with width `10` and height `20`, and then move the pen to position `60 70`.
 
 <table>
   <tr>
