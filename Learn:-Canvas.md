@@ -1,6 +1,6 @@
 ## Canvas
 
-`evy` outputs drawing commands to a drawing area called **canvas**. The canvas is located in the top-right corner of the screen.
+`evy` outputs drawing commands to a drawing area called the **canvas**. The canvas is located in the top-right corner of the screen.
 
 <img width="500" alt="evy playground with coordinates and labels" src="https://github.com/foxygoat/evy/assets/1596871/d5b68821-dea6-42c5-a140-89732d779f7d">
 
@@ -8,7 +8,7 @@ Positions on the canvas are defined by a coordinate system, similar to the Carte
 
 A point on the canvas is defined by its **x** and **y coordinates**, which are written as `x y`.  For example, the point `30 60` has an x-coordinate of 30 and a y-coordinate of 60.
 
-<img width="300" alt="Catesian coordinates with x and y axes and point (30, 60)" src="https://github.com/foxygoat/evy/assets/1596871/5fc9af50-cf65-48f6-a26a-b0f5bdd956d7">
+<img width="300" alt="Cartesian coordinates with x and y axes and point (30, 60)" src="https://github.com/foxygoat/evy/assets/1596871/5fc9af50-cf65-48f6-a26a-b0f5bdd956d7">
 
 The canvas ranges from coordinates `0 0` to `100 100`. This means that the corners of the canvas have the following coordinates:
 
