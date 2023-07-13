@@ -13,7 +13,7 @@ A point on the canvas is defined by its **x** and **y coordinates**, which are w
 The canvas ranges from coordinates `0 0` to `100 100`. This means that the corners of the canvas have the following coordinates:
 
 - Bottom left: `0 0`  
-- Bottom right: `100 0`,
+- Bottom right: `100 0`
 - Top left: `0 100`  
 - Top right: `100 100`
 
