@@ -44,7 +44,7 @@ What does this program output?
 print "hola
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -84,7 +84,7 @@ print "2"
 print "1"
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
