@@ -1,1 +1,1 @@
-[Overview](https://github.com/foxygoat/evy/wiki/) | [About](https://github.com/foxygoat/evy/wiki/About) | [Playground](https://evy.dev/)
+[Overview](https://github.com/foxygoat/evy/wiki/) | [About](https://github.com/foxygoat/evy/wiki/About) | [Playground](https://evy.dev/) | [Gallery](https://github.com/foxygoat/evy/wiki/Gallery)
