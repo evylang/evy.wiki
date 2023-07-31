@@ -223,7 +223,7 @@ Which program creates the following output?
 (● _ ●)
 ```
 
-Chose two correct answer:
+Chose two correct answers:
 
 - [ ] A:
 
@@ -263,7 +263,7 @@ Which program creates the following output?
 * * *
 ```
 
-Chose two correct answer:
+Chose two correct answers:
 
 - [ ] A:
 
