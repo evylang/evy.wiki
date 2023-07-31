@@ -103,7 +103,9 @@ circle 30</pre>
       <pre >
 color "red"
 move 50 50
-circle 30</pre>
+circle 30
+grid
+</pre>
     </td>
     <td>
       <img width="250" alt="canvas with red circle and grid" src="https://github.com/foxygoat/evy/assets/1596871/447096c4-73be-4094-b0a1-c0bf7a72e231">
