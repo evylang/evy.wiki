@@ -16,7 +16,7 @@ Without the quotation marks, this program will generate an error.
 ```
 
 ## More Arguments
-`print` can take 0, 1, 2 or more arguments. Each argument is printed _without_ the quotation marks.
+`print` any number of arguments: 0, 1, 2, …. Each argument is printed _without_ the quotation marks.
 Arguments are separated by a single space. After the last argument has been printed a new line or return will be printed.
 
 The following program
@@ -29,3 +29,5 @@ creates the output
 1 2 3
 look at me
 ```
+
+`print` without any arguments prints an empty new line. 
