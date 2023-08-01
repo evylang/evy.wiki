@@ -6,7 +6,7 @@ What does this program output?
 print "hello"
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -127,7 +127,7 @@ print "1" "2"
 print "3"
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A:
 
@@ -179,7 +179,7 @@ print "x"
 print "y" "z"
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A:
 
@@ -223,7 +223,7 @@ Which program creates the following output?
 (● _ ●)
 ```
 
-Chose two correct answers:
+Choose two correct answers:
 
 - [ ] A:
 
@@ -263,7 +263,7 @@ Which program creates the following output?
 * * *
 ```
 
-Chose two correct answers:
+Choose two correct answers:
 
 - [ ] A:
 
