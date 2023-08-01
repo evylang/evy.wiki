@@ -8,7 +8,7 @@ move 50 50
 circle 20
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:  
   ![reddot-a](https://github.com/foxygoat/evy/assets/1596871/f474edcf-7e03-44e6-8c1e-54f58c993622)
@@ -37,7 +37,7 @@ move 50 50
 rect 20 20
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:  
   ![red-rect-a](https://github.com/foxygoat/evy/assets/1596871/c8dc0c5f-be56-4487-bc5e-069d05f066df)
@@ -67,7 +67,7 @@ line 20 20
 line 20 80
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:  
   ![lines-a](https://github.com/foxygoat/evy/assets/1596871/bcd584d9-95b3-4796-8087-a05c05a013de)
@@ -99,7 +99,7 @@ color "red"
 circle 10
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:  
 ![lines-circle-a](https://github.com/foxygoat/evy/assets/1596871/7f7209be-f01a-4ddb-a249-bbaec80eb25f)
