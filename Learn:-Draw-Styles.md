@@ -64,7 +64,9 @@ rect 5 40</pre>
   </tr>
 </table>
 
-Optionally, you can specify a color to clear the canvas to. In the following example, the canvas is cleared to green:
+The `clear` command clears the canvas to a default color of `"white"`.
+However, you can optionally specify a color to clear the canvas to. If
+you do, the whole canvas background will be set to the given color.
 
 <table>
   <tr>
