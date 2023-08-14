@@ -1,4 +1,7 @@
-# Exercise Overview
+# Learn and Practise
+
+The table of contents below is not yet fully fleshed out, see 
+the sidebar on the right for ready to go Learn and Practise sections.
 
 1. Sequential Instruction Execution  
     `print`; `rect`, `circle`, `line`, `move`, `color`  
