@@ -17,7 +17,7 @@ B
 ```
 
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
