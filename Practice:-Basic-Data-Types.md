@@ -2,7 +2,7 @@
 
 What is the type of `2`?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -18,7 +18,7 @@ Chose one correct answer:
 
 What is the type of `-2.3`?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -34,7 +34,7 @@ Chose one correct answer:
 
 What is the type of `0`?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -50,7 +50,7 @@ Chose one correct answer:
 
 What is the type of `true`?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -66,7 +66,7 @@ Chose one correct answer:
 
 What is the type of `false`?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -82,7 +82,7 @@ Chose one correct answer:
 
 What is the type of `"abc"`?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -98,7 +98,7 @@ Chose one correct answer:
 
 What is the type of `"Howdie!"`?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -114,7 +114,7 @@ Chose one correct answer:
 
 What is the type of `"1"`?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -130,7 +130,7 @@ Chose one correct answer:
 
 What is the type of `"-3.1"`?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -146,7 +146,7 @@ Chose one correct answer:
 
 What is the type of `"true"`?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -162,7 +162,7 @@ Chose one correct answer:
 
 What is the type of `"false"`?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -182,7 +182,7 @@ What does this program output?
 print 1 2 12
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -215,7 +215,7 @@ What does this program output?
 print false true
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -249,7 +249,7 @@ What does this program output?
 print false "true"
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -282,7 +282,7 @@ What does this program output?
 print 1 "2"
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -315,7 +315,7 @@ What does this program output?
 print 1 "2
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -348,7 +348,7 @@ What does this program output?
 print +1 "2"
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -381,7 +381,7 @@ What does this program output?
 print "3" .5
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -415,7 +415,7 @@ Which program creates the following output?
 true false
 ```
 
-Chose three correct answer:
+Choose three correct answers:
 
 - [ ] A: 
 
@@ -451,7 +451,7 @@ Which program creates the following output?
 1 2
 ```
 
-Chose three correct answer:
+Choose three correct answers:
 
 - [ ] A: 
 
@@ -487,7 +487,7 @@ Which program creates the following output?
 true 2
 ```
 
-Chose three correct answer:
+Choose three correct answers:
 
 - [ ] A: 
 
@@ -519,7 +519,7 @@ Chose three correct answer:
 
 What type is the argument of the `color` command?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -535,7 +535,7 @@ Chose one correct answer:
 
 What type is the argument of the `circle` command?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -551,7 +551,7 @@ Chose one correct answer:
 
 What type is the argument of the `width` command?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
@@ -567,7 +567,7 @@ Chose one correct answer:
 
 What type is the argument of the `clear` command if there is one given?
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `string`
 - [ ] B: `bool`
