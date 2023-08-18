@@ -1014,7 +1014,7 @@ Which program creates this drawing ?
 
 <img width="400" alt="squares" src="https://github.com/foxygoat/evy/assets/1596871/681319a3-61d9-4435-baa8-8376ae6096fb">
 
-Choose two correct answer:
+Choose two correct answers:
 
 - [ ] A: 
 
@@ -1066,7 +1066,7 @@ Which program creates this drawing ?
 
 <img width="400" alt="squares" src="https://github.com/foxygoat/evy/assets/1596871/fa79c1fb-6d5d-46f1-aacb-814e7ff9851b">
 
-Choose two correct answer:
+Choose two correct answers:
 
 - [ ] A: 
 
@@ -1118,7 +1118,7 @@ Which program creates this drawing ?
 
 <img width="400" alt="lines" src="https://github.com/foxygoat/evy/assets/1596871/2506ba1f-ccfc-4f66-8cbb-855ea2224f1f">
 
-Choose two correct answer:
+Choose two correct answers:
 
 - [ ] A: 
 
@@ -1183,7 +1183,7 @@ Which program creates this drawing ?
 
 <img width="400" alt="circles" src="https://github.com/foxygoat/evy/assets/1596871/46622bd4-3660-413c-8ff0-eeb0d0a90581">
 
-Choose two correct answer:
+Choose two correct answers:
 
 - [ ] A: 
 
