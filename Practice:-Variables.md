@@ -8,7 +8,7 @@ s = true
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `true`
 - [ ] B: `bool`
@@ -31,7 +31,7 @@ s = true
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `true`
 - [ ] B: `string`
@@ -54,7 +54,7 @@ s = "true"
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `true`
 - [ ] B: `string`
@@ -77,7 +77,7 @@ s = 3
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `number`
 - [ ] B: `3`
@@ -100,7 +100,7 @@ s:num
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `number`
 - [ ] B: `3`
@@ -122,7 +122,7 @@ s = 3
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `num`
 - [ ] B: `3`
@@ -144,7 +144,7 @@ s := 3
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `num`
 - [ ] B: `3`
@@ -166,7 +166,7 @@ s = "3"
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `num`
 - [ ] B: `3`
@@ -188,7 +188,7 @@ s := "3"
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `num`
 - [ ] B: `3`
@@ -210,7 +210,7 @@ s = true
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `bool`
 - [ ] B: `3`
@@ -232,7 +232,7 @@ s := true
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `bool`
 - [ ] B: `true`
@@ -255,7 +255,7 @@ s := "abc"
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `bool`
 - [ ] B: `"abc"`
@@ -278,7 +278,7 @@ s = "abc"
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `bool`
 - [ ] B: `"abc"`
@@ -301,7 +301,7 @@ s = "123"
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `bool`
 - [ ] B: `"abc"`
@@ -324,7 +324,7 @@ s := "123"
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `bool`
 - [ ] B: `"abc"`
@@ -347,7 +347,7 @@ s := "123"
 print s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ] A: `bool`
 - [ ] B: `"abc"`
@@ -369,7 +369,7 @@ s := "false"
 print s s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -403,7 +403,7 @@ s := true
 print s s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -437,7 +437,7 @@ s:bool
 print s s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -472,7 +472,7 @@ s = true
 print s s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -507,7 +507,7 @@ s = true
 print s s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -541,7 +541,7 @@ s:num
 print s s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -575,7 +575,7 @@ s := 2
 print s s
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:
 
@@ -628,7 +628,7 @@ move 20 20
 line 80 20
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 - [ ]  A:  
   ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
 - [ ]  B:  
@@ -673,7 +673,7 @@ move 20 20
 line 80 20
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:  
   ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
@@ -719,7 +719,7 @@ move 20 20
 line 80 20
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:  
   ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
@@ -765,7 +765,7 @@ move 20 40
 line 80 40
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:  
   ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
@@ -812,7 +812,7 @@ move 20 40
 line 80 40
 ```
 
-Chose one correct answer:
+Choose one correct answer:
 
 - [ ]  A:  
   ![lines-1](https://github.com/foxygoat/evy/assets/1596871/cb0a8678-ec98-4888-9946-465f459cea1f)
@@ -838,7 +838,7 @@ Which program creates the following output?
 true false
 ```
 
-Chose three correct answers:
+Choose three correct answers:
 
 - [ ] A: 
 
@@ -883,7 +883,7 @@ Which program creates the following output?
 1 0
 ```
 
-Chose three correct answers:
+Choose three correct answers:
 
 - [ ] A: 
 
@@ -927,7 +927,7 @@ Which program creates the following output?
 0 false
 ```
 
-Chose three correct answers:
+Choose three correct answers:
 
 - [ ] A: 
 
@@ -971,7 +971,7 @@ Which program creates the following output?
 0 true
 ```
 
-Chose three correct answers:
+Choose three correct answers:
 
 - [ ] A: 
 
@@ -1014,7 +1014,7 @@ Which program creates this drawing ?
 
 <img width="400" alt="squares" src="https://github.com/foxygoat/evy/assets/1596871/681319a3-61d9-4435-baa8-8376ae6096fb">
 
-Chose two correct answer:
+Choose two correct answer:
 
 - [ ] A: 
 
@@ -1066,7 +1066,7 @@ Which program creates this drawing ?
 
 <img width="400" alt="squares" src="https://github.com/foxygoat/evy/assets/1596871/fa79c1fb-6d5d-46f1-aacb-814e7ff9851b">
 
-Chose two correct answer:
+Choose two correct answer:
 
 - [ ] A: 
 
@@ -1118,7 +1118,7 @@ Which program creates this drawing ?
 
 <img width="400" alt="lines" src="https://github.com/foxygoat/evy/assets/1596871/2506ba1f-ccfc-4f66-8cbb-855ea2224f1f">
 
-Chose two correct answer:
+Choose two correct answer:
 
 - [ ] A: 
 
@@ -1183,7 +1183,7 @@ Which program creates this drawing ?
 
 <img width="400" alt="circles" src="https://github.com/foxygoat/evy/assets/1596871/46622bd4-3660-413c-8ff0-eeb0d0a90581">
 
-Chose two correct answer:
+Choose two correct answer:
 
 - [ ] A: 
 
