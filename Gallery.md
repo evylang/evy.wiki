@@ -31,3 +31,9 @@ Variations:
 
 [Source](https://evy.dev/#content=H4sIAAAAAAAACo2TXW7DIBCE3zkFygEifowhx0kdlFp1g4SiWrl9t4mBJVqK35D8sTOLZ65xvjD2HX48N4KPgk1hCZEfor8c2DTHafFcio1Q4u+8EQ+/LGE9sOinO1yE62kOcCSknl9ekBVNShQKbkiTqI/lPH0RpjCzfs53nxmTxHaMsf0xWqH1tzFPyxoWy8trRyGuILCgeXeTHlEjxmYmhvVGM4JipChrwXnoQm4PZPfI1RDaTXGbXrGPqMpPhRQlt4NpSYFlRb4izRjR+PGKD3ktlOcayWk+iT5jxwYjh2ynKSWL4yOcdVXmV1K5Ky0d3+K+eTEEUTc0yzhHqqisUgFVZVBjegQM0XTvcO06xNgaUoqp+wiEwspjbm+I59s1vRy0SJkSckt2HNKZEjOYPmP+YZCWU2RkDE7wiY6VwgythRholGu1DjEtz4r9Am5CO3FwBgAA)
 
+## Monte Carlo PI aporximation (Julia, 9/23)
+
+<img width="250" alt="black background, red quarter circle" src="https://github.com/foxygoat/evy/assets/1596871/0ea41853-4fec-4141-bb5f-505eb34947f0">
+
+
+[Source](https://evy.dev/#content=H4sIAAAAAAAAE3VQSw7CIBDdc4oJyzaxrXHV2MMgUEOkUClo2XlDr+QAdVETZzHkfWDeoExvwkTIaB1465mGfgDHzFVC1+YigLVutOgyjHsoElzuzsNarXWsYmbViMJ5gOLJjIEhtXrjpBH5nFV6AIVmy1DBiWSlaWzwc/AZcL0Uu1PGA32/eopXv0YQjj3/DOZW437USUHLYL3IX/GiGb/RXa7JPiSuhB8BMfWSQjmuJbSHI0m+Dw12/29BAQAA)
