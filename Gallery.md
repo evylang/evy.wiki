@@ -35,5 +35,10 @@ Variations:
 
 <img width="250" alt="black background, red quarter circle" src="https://github.com/foxygoat/evy/assets/1596871/0ea41853-4fec-4141-bb5f-505eb34947f0">
 
-
 [Source](https://evy.dev/#content=H4sIAAAAAAAAE3VQSw7CIBDdc4oJyzaxrXHV2MMgUEOkUClo2XlDr+QAdVETZzHkfWDeoExvwkTIaB1465mGfgDHzFVC1+YigLVutOgyjHsoElzuzsNarXWsYmbViMJ5gOLJjIEhtXrjpBH5nFV6AIVmy1DBiWSlaWzwc/AZcL0Uu1PGA32/eopXv0YQjj3/DOZW437USUHLYL3IX/GiGb/RXa7JPiSuhB8BMfWSQjmuJbSHI0m+Dw12/29BAQAA)
+
+## Barnsley Fern (Julia, 9/23)
+
+<img width="250" alt="computer generated fern leaf" src="https://github.com/foxygoat/evy/assets/1596871/0f869570-feea-4acc-8e99-5f1b78927613">
+
+[Source](https://evy.dev/#content=H4sIAAAAAAAAE22Q3QqDMAyF7/sUxUvF0vqHjO1hhlYRNELHRvv2a1JZ1ZmLNudw8jW0W+fV8GQ0WkPCzA3eC7N0OjohCAiKDT5snjBqXkssxn0Z/kCzV6SmwRt3LoUMGgusj8goHUqhGp5yR66eX3o32Z4mReGTlufYxaEdqigpkGGLWedbJZoLtqqP7BytONxe0psYqDa6FFX1w5/XbSNRVv/EfLNDgsKHhaGnG1lgqcUpCJRl/eDvZzb1e7tUybwkv5tMN2t8sWZI+AKlCrCY2gEAAA==)
