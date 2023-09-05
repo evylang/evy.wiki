@@ -1,0 +1,2 @@
+- [ ] `Token()` methods in pkg/parser/ast.go are sometimes separated form types.
+- [ ] an AST Node should maybe track a Location, rather than a Token (note: Location is currently Token fields)
