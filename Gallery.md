@@ -31,7 +31,7 @@ Variations:
 
 [Source](https://evy.dev/#content=H4sIAAAAAAAACo2TXW7DIBCE3zkFygEifowhx0kdlFp1g4SiWrl9t4mBJVqK35D8sTOLZ65xvjD2HX48N4KPgk1hCZEfor8c2DTHafFcio1Q4u+8EQ+/LGE9sOinO1yE62kOcCSknl9ekBVNShQKbkiTqI/lPH0RpjCzfs53nxmTxHaMsf0xWqH1tzFPyxoWy8trRyGuILCgeXeTHlEjxmYmhvVGM4JipChrwXnoQm4PZPfI1RDaTXGbXrGPqMpPhRQlt4NpSYFlRb4izRjR+PGKD3ktlOcayWk+iT5jxwYjh2ynKSWL4yOcdVXmV1K5Ky0d3+K+eTEEUTc0yzhHqqisUgFVZVBjegQM0XTvcO06xNgaUoqp+wiEwspjbm+I59s1vRy0SJkSckt2HNKZEjOYPmP+YZCWU2RkDE7wiY6VwgythRholGu1DjEtz4r9Am5CO3FwBgAA)
 
-## Monte Carlo PI aporximation (Julia, 9/23)
+## Monte Carlo PI approximation (Julia, 9/23)
 
 <img width="250" alt="black background, red quarter circle" src="https://github.com/foxygoat/evy/assets/1596871/0ea41853-4fec-4141-bb5f-505eb34947f0">
 
@@ -42,3 +42,9 @@ Variations:
 <img width="250" alt="computer generated fern leaf" src="https://github.com/foxygoat/evy/assets/1596871/0f869570-feea-4acc-8e99-5f1b78927613">
 
 [Source](https://evy.dev/#content=H4sIAAAAAAAAE22Q3QqDMAyF7/sUxUvF0vqHjO1hhlYRNELHRvv2a1JZ1ZmLNudw8jW0W+fV8GQ0WkPCzA3eC7N0OjohCAiKDT5snjBqXkssxn0Z/kCzV6SmwRt3LoUMGgusj8goHUqhGp5yR66eX3o32Z4mReGTlufYxaEdqigpkGGLWedbJZoLtqqP7BytONxe0psYqDa6FFX1w5/XbSNRVv/EfLNDgsKHhaGnG1lgqcUpCJRl/eDvZzb1e7tUybwkv5tMN2t8sWZI+AKlCrCY2gEAAA==)
+
+## Coin toss with streaks (Mali and Julia, 9/23)
+
+![cointoss](https://github.com/foxygoat/evy/assets/1596871/7590498a-c5bb-4711-a98e-bdd6326e5e97)
+
+[Source](https://evy.dev/#content=H4sIAAAAAAAAE31Uy24TMRTdz1fcWuqqUjtMO32MyIoN+66QkJAzc2di4tiR7UlSUCT+gDUSEhsQEttu+B5+AD4BP+blpGqkJH7cxzn3Hl9tFNIlFDNIky2rzAJeJLUUBj7OqUbOBBbEyDWBmq4YfygIVYxysk8qRbevJBM6SaSASm4F7ArRruCd+03AfpoWtS60UUw0/oDVsIOXkKd+N5jADMgCaaWJP0eu8djAUMZ7A1H5/5IjVX7lwLxmzYLbrwk+w3kA6XaaI64hPb98wnu02jLhyrHm9OEg0n0pFbr7xCFI6laUB76l5FIBaSSvAlRLXi4RiFRUNBjOLi7As/WbldwgZHlfk5IpiwuyNLq8DohDX6glKQpSojCoCGj2AYvLq723MLgzQP59+/6LJH0uX7gx3M1zuezldRZF+vn1bZulafXny6e/vz+PUSu2YRWqKes5p+UyUKyoXoBNNEbOUwh5nKTc7i4dLIegnM6xwxq4enK3+6gY2c0E4EQ2PYHovlNN3K8DpRwotFNcrMkhQU8jEmnMcJBnKMuKNrZVNMRRWBpneZsnB6AGcRVzKflxvznWpuv21aQgOdzlPfITJ80eU+D/RrbApcbzkYZC0yoRIcWVfM+iOtQWuZesU7AdEIN3MLUPslucOZH8eIT4Za50496QXtuApg4wLLgTuA/j5nQDp5p0sbtQY9es96Q47iH6mhx3S6FuuYlOXFoLvIKsr4pyvUwn9J3PcyNntHhi5nTTYRBJMO5zTRvQkZv1izM7WY9yDUaxdEKPhlHzHwEyKt+lBQAA)
