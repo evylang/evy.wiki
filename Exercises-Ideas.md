@@ -3,4 +3,4 @@
 - create drawing with interactive drawing tool
 - what's wrong with this code
 - change this code
-- fix this code
+- fix this code / debugging
