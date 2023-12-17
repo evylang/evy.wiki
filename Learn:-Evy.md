@@ -5,8 +5,7 @@ Evy is a programming language that helps you learn how to code. It's made for pe
 You can try it out on the Evy website [evy.dev](https://evy.dev), where you can choose from a variety of examples to get you started. If you have some programming experience, you may also find the [Syntax by Example](https://github.com/foxygoat/evy/blob/master/docs/syntax_by_example.md) or the [Language Specification](https://github.com/foxygoat/evy/blob/master/docs/syntax_grammar.md) helpful.
 
 Write your code on the left. Click `Run` to see the output on the right, including any text or drawings that your code generates. 
-
-<img width="1118" alt="evy-playground" src="https://github.com/foxygoat/evy/assets/1596871/7d82073f-7f46-4676-9f78-2919a68ae138">
+<img width="1118" alt="evy-playground" src="https://github.com/evylang/evy/assets/1596871/a436f263-c0fa-437b-9833-e6de82978783">
 
 ## Hello world in Evy
 
