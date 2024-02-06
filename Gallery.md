@@ -1,3 +1,11 @@
+## 02/24
+
+<img width="250" alt="circle drawing" src="https://github.com/evylang/evy/assets/1596871/e19846a7-7f45-46f9-86ee-315f4e5fbc76">
+
+Julia: Learning p5js, translating as much as I can
+
+[Source](https://play.evystage.dev/#content=H4sIAAAAAAAAE0vLzMlRUCrPyCxJVeLiys9TyM0vS1WosMorzVWoBJFcCkAAEVSoBHOSM4uSc1IVLLlS81K4ACAqkE1AAAAA)
+
 ## Pentaphobe's L-system (11/23)
 
 <img width="250" alt="tree-like l-system animation" src="https://github.com/evylang/evy/assets/1596871/4bde334e-8c3b-432c-94c9-183a358b71f4">
