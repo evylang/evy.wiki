@@ -8,7 +8,7 @@ print "hello"
 
 Choose one correct answer:
 
--A 🔲
+[]A
 
     ```
     "hello"
