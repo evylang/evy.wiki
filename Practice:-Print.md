@@ -8,12 +8,12 @@ print "hello"
 
 Choose one correct answer:
 
-- A[ ]
+-A 🔲
 
     ```
     "hello"
     ```
-- [ ]  B:
+-[ ]B:
 
     ```
     hello
