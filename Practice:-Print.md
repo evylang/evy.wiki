@@ -31,6 +31,16 @@ Choose one correct answer:
 - [x] E: program errors
 - [x] F: none of the above
 
+#### Hint
+Consider being a computer..
+
+#### Hint
+asdlf
+
+#### Hint
+alskdjf
+
+
 <details>
   <summary>Solution</summary>
   B
