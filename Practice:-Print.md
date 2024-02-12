@@ -13,23 +13,23 @@ Choose one correct answer:
     ```
     "hello"
     ```
-- [ ] B:
+- [X] B:
 
     ```
     hello
     ```
-- [ ] C:
+- [x] C:
 
     ```
     print hello
     ```
-- [ ] D:
+- [x] D:
 
     ```
     print "hello"
     ```
-- [ ] E: program errors
-- [ ] F: none of the above
+- [x] E: program errors
+- [x] F: none of the above
 
 <details>
   <summary>Solution</summary>
