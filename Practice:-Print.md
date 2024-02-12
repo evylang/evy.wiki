@@ -8,22 +8,22 @@ print "hello"
 
 Choose one correct answer:
 
-[]A
+A:
 
     ```
     "hello"
     ```
--[ ]B:
+B:
 
     ```
     hello
     ```
-- [ ]  C:
+C:
 
     ```
     print hello
     ```
-- [ ]  D:
+D:
 
     ```
     print "hello"
