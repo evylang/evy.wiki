@@ -1,13 +1,13 @@
-## Lois' and Macsen's Spiral
+## Lois' and Macsen's Spiral (05/24)
 
-![spiral](https://github.com/evylang/evy/assets/1596871/3230e173-c12b-4a4b-a08b-a96a44a3acfa)
+<img width="250" alt="spiral" src="https://github.com/evylang/evy/assets/1596871/3230e173-c12b-4a4b-a08b-a96a44a3acfa">
 
 [Source](https://play.evy.dev/#content=H4sIAAAAAAAAE51WTW/jNhC961c8LBBUjrMWna0XrVEX6KW3Fj0E2INhGLQ0sohIpEFScdxfXwwpyrI3e6kvEcn5eDNvPnJSWG/wZbH8ebn6NcuKAo0546wqgnLwDaGy8qz0ESfSyEtly5aKyvhZdiK9d+pfYgNi8TUof2ukR21l6ZXRMDWs1JXpQNYaC2+gtLem6ktasPifxkIbTU/oHUEs8GIvEAvxBbWxkOhMRVZ6guxMr/0iU92JbE3RfPArViiKG5cM2spK9S5AelEd4UD+TKTHYEyNyniXVdR6ufeDqeUQw0SQjbmTsrJ94m9LkJbgzwa67w5kOUfSozQcV5vypzxaY17dmi+iD7vGS0M4yhOUHvCBZNnAM0DJeDjl7FgPuGzE9TyxIqt1wDTYkfrY0g/NhBz/o8pXyAFuRKuc/smzLGnTKS29sZyRL18FU3QkfotBZ6NbhsKopXZYicUqpKo0+o2sd6it6VDR0RI5tjFIZnWvy3RY636U4e8MACz53mrkSfcRJzVDgeUvIiNdZdFCWRpjK7fe7thGCJozwYeYydHe+/h1CV/xEhvkpXGj5gyPqUSCKL+7lM7v3weQ23dcdhNUR/J7K5U+mPO+NK3pLSN03nLh6BEI12CjHFgn1Gg05zDoJKGQQ0sVcjHjHF6obc0Z+UrMkJeNcaRxuOAvWTrSs6SlU58OBHNlq7omS9pjQJc8QRNVVAXVZsQXH/etcn6EHx46+b5vmPeVYE8RT3jh7lSxIvSRkGvMsYyQgm1soMDYHqOR8aVkJXeySvsanxrX5g81lkI8PGAlHh5mnzCRveLC5uY0x7bcBblAxoSiidSEKG6GfSzosRtjMaaeSrmI/bTeXJ+i9diu3I1Dyrgc+bwVELsskfH3Bxzc5n4dRHWqFzbxLO5p4NsPiuuqNl9Gl+dGtTSg2YodfmOqpK7S1TJeZZOcBuCb1FFDwGlc3qVe6YreA82m1xXyIQ0FVmL2OIK5V5tGsp1a2l0liwKdeUvQ4Vp1bHx74foeNsabbHv6Hjdr7QM56e5mJdwHwuOc0Mg3XgGkcTb2lbvzrHwzDjmUpD1Pdo9cPEHMFlP9FxPq5wmuUbVPXg8XbswnzsR6lJ6EtBW7+UpceZivxDWYsESR9ucVraonXP7OXBo7oZJvRln+HSzJ1/Fm7IVJxW7SxzxV9CgRmd8Mf+d3Fc8/1xKdhns/tltwUxT4o6oYnusPnpfvDW9hB/BQiuAXsQ2v3A2D/Gaq86CIjx+Mda6X9J4GXiffVdd3P9r9g9qZcJbaM6CyCdPqcIn8xsCuCyOeL3dn3h1X14/Icw4Uz0KENSUEPmN5ty+uJG4m3ynF79nU3f83v5yYX17NX+4GIr9H0j4YgxPWs6IIrsXiGZ/RyVdy/H8M5yzL/gPGpJVgJwoAAA==)
 
 ## Grey hair (03/24)
 Duana's idea, Julia's execution:
 
-![linear-exp](https://github.com/evylang/evy/assets/1596871/1919b136-a74f-4c8d-8357-c9072f9f24ef)
+<img width="250" alt="Graying hair exponentially and linearly" src="https://github.com/evylang/evy/assets/1596871/1919b136-a74f-4c8d-8357-c9072f9f24ef">
 
 Linear (left) versus exponential (right) hair greying over time
 
@@ -96,12 +96,23 @@ Variations:
 
 ## Coin toss with streaks (Mali and Julia, 9/23)
 
-![cointoss](https://github.com/foxygoat/evy/assets/1596871/7590498a-c5bb-4711-a98e-bdd6326e5e97)
+<img width="250" alt="spiral" src="https://github.com/foxygoat/evy/assets/1596871/7590498a-c5bb-4711-a98e-bdd6326e5e97">
 
 [Source](https://play.evy.dev/#content=H4sIAAAAAAAAE31Uy24TMRTdz1fcWuqqUjtMO32MyIoN+66QkJAzc2di4tiR7UlSUCT+gDUSEhsQEttu+B5+AD4BP+blpGqkJH7cxzn3Hl9tFNIlFDNIky2rzAJeJLUUBj7OqUbOBBbEyDWBmq4YfygIVYxysk8qRbevJBM6SaSASm4F7ArRruCd+03AfpoWtS60UUw0/oDVsIOXkKd+N5jADMgCaaWJP0eu8djAUMZ7A1H5/5IjVX7lwLxmzYLbrwk+w3kA6XaaI64hPb98wnu02jLhyrHm9OEg0n0pFbr7xCFI6laUB76l5FIBaSSvAlRLXi4RiFRUNBjOLi7As/WbldwgZHlfk5IpiwuyNLq8DohDX6glKQpSojCoCGj2AYvLq723MLgzQP59+/6LJH0uX7gx3M1zuezldRZF+vn1bZulafXny6e/vz+PUSu2YRWqKes5p+UyUKyoXoBNNEbOUwh5nKTc7i4dLIegnM6xwxq4enK3+6gY2c0E4EQ2PYHovlNN3K8DpRwotFNcrMkhQU8jEmnMcJBnKMuKNrZVNMRRWBpneZsnB6AGcRVzKflxvznWpuv21aQgOdzlPfITJ80eU+D/RrbApcbzkYZC0yoRIcWVfM+iOtQWuZesU7AdEIN3MLUPslucOZH8eIT4Za50496QXtuApg4wLLgTuA/j5nQDp5p0sbtQY9es96Q47iH6mhx3S6FuuYlOXFoLvIKsr4pyvUwn9J3PcyNntHhi5nTTYRBJMO5zTRvQkZv1izM7WY9yDUaxdEKPhlHzHwEyKt+lBQAA)
 
 ## Interactive drawing for exercises (Julia, early 23)
 
-![draw](https://github.com/evylang/evy/assets/1596871/2a62f28d-90bc-4117-8991-767f0a2fb58f)
+<img width="250" alt="draw" src="https://github.com/evylang/evy/assets/1596871/2a62f28d-90bc-4117-8991-767f0a2fb58f">
 
 [Source](https://play.evy.dev/#content=H4sIAAAAAAAAE41VbW+bMBD+zq+4IlVKykhAW76gpX+lothJrVLTGVjxpv33nc8Y2yTNFiXkfL6Xx3ePjwaqI/yeqkMB2jxUzcTYV2UBbKrwoaviT8K6D2nsTnXb86Qf6oGbZSo7yVPY7yF9637y9AukivfiF5+8qNOEqfojSU6jbIBEwE/T8lqRZFRPZyWYXzVC4T6txQlsuuNxTkJqb6q6vicVl+zSw8GBTl1o9SrUSy1Zy30w80s6CSYrTJUc37BC+HRZ7kxVlhBzdDjz4cnKE+gowbJQfBiVXIOeDLTCACWpLEjWi1bP2iAM1rDnn4X9V/nGd0Yos2bHEKr509DsbP9tFGz29XKugzS7CX8aNvVzD1OOy+3NCPp2BI0R9DYqEBWQjkU8cuB9VxxxXYOwiLBR3SgZTPuy2MIDFo92tN/R8Y4N4bftOrahTt0dCTB1hWRt5NmdFEEZie47g2cK1gaFDtZL7pXnuxJygHSqUsybavzTWEV71jQ0DilL93VN2c8ZGnWI7vQtrlLwIwxqtNwj/tiC5PMRiUu2LjnmcLDG9yQkrm9nSGUHMwAyZ7TT5woblhNV/YDlOl8cnYl+MAOr/6EG2MxItw+LlG1mqKSzkqsM+T76DmXwdVWdEKpjPHl99175FS9/H50XsR9B5dMWHo9uqfMZTegcXUXXmngTb5mvUTxmPwQbXqDYFQfbr65F/qYvfbspGD+bMXMP+N3Dobjf2hwntBCmiKqWZ44zqSxKdynMh8akAK9ohTSKcGSRTQEitjGjTsQc9pCDd8GMUnFmEVG0eXBYA7L1t28danlXzJGe27p5TaOCfIsi5+USm5CiKvOqMH9eRlZGlZVrAOEb5n8hZAuFLrNEe1kZQ7/hl9/yo/Nl0QSLzx7vxX75Db/8Sl+Q4HRVZfhilXhxijXhc3mN6ZJi/QUDtIndxAgAAA==)
+
+
+## Color gradients with HSL (Julia, 05/24)
+
+<img width="250" alt="gradients" src="https://github.com/evylang/evy/assets/1596871/4943c2fd-3272-48a5-b89d-302737934ef2">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE32Q72qEMBDEv/sUw4Ggpa2xvWsh0IeJcTXBmBz543FvXxKllML1yy4MOz92ZnIeGvwLXtiZ0DPGKgBQwUB3b4xlCZddXN1G0F3/I3iSEey1x5lVZMeqmv7FfT6gPYB1XfEFigFREaQzzuOmo8JVeLFSJB/yFaAScYiAkWZPFGD0QlAu+QBnd7NxckHzweVd2HZ3BRF5HsmLqJ3FQPFGZMHwUh5truQl2dg+o+kZ41MyZtODF1beD8Tg9awiLzsqSyH8pvyFXBjHqsfREAYjFtndlI7UVlOysmTNOWxay2d5H3ib1lLR3kATrl7bOOGkgmnqbaQZ9VbXZbSnDHl6Z5lx+NvS5zd7Ai5o6wEAAA==)
+
+<img width="250" alt="lines" src="https://github.com/evylang/evy/assets/1596871/a677aca6-3f57-4664-a1a2-e1935300292e">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE21QzWrDMBi7+ylEIJB0kJ+2gxLYXmTs4KRfElPHCfaXbGzs3Yft9FDoxVhCkiX3s2H8OvVDzRlSq8E0SUeGySZ/op8tFJo3WGkGQn0SADA6DRVuZQnHVi0U0DRvBHW4oArQUse4oK4qcRdr2ZJ+0L6c8Rrl3axni6TVsrslgWH6ZmRuscowVC7IXIUoy/C+I3bgkXbbl+IRi7RyIibrRL+aLujMOrnGrFNRFLH7Sn6Ppz+qz0A5yZ7yPT1srRrGwOzFVI9MkwmeHO+oA3t37ll1zPIVn3mOzzzHR09csu/tkYxOZ+l2pQHplqbhyBM/4HCqQkxsGv/lHxFNfcDHAQAA)
