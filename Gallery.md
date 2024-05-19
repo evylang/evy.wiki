@@ -1,3 +1,9 @@
+## Lois' and Macsen's Sweeper (05/24)
+
+<img width="250" alt="spiral" src="https://github.com/evylang/evy/assets/1596871/41f0d910-7a91-4971-917d-8ffe785d54cf">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE5WRXY6bMBSF372KI6SRknQIMDOppqjpe/dQCRlzSawYOzImgV11DV1ZZfMzg5SXQUL4/hw436Hk4nKyptMV8iMiJU9nd7I0RIxdpW+97rO37PCD9b44pGyYnq1/ZqwvjKpy3TVsWE53Wbkzsv2BCWmFosLySnZB8MZqqRTK5ausddZcCJGlKmJMKOL285i5MzlepF5sua7w+j1lVyu1qxH91tJJrsD1SVH+dPv394+OMCkYSxIIo29kXYvamgYVnSxRC2fgLXHdsrrTYi68+XkngACAJddZjc2s3eEqt0iQvaeMvMHwhsryeyGMMp0tRuggnuEEr8iVqqMotMcNrNJZ75+5dZa6di142R9WawMpZe6rlWw0FTIYMwtoH6EYDa5lwx2xoGvMjdBjCMUDjNAPfxlH9KEapmrU9L6Pb9gIM31mix1GnsFv+Vkr9edZGMoaPX6uU4Cx6PELmyxNEa9n26DyV5LgLJ1/IVpZEUwdzoLrG2+f0Ro0/EKQDqXptKB8UY65HLGZc8ne0y3isb9sBSQPuXQWkAHxyD+6CWFPMMMjmOErMM5cvaY0zplmTZWvzL1ghx7xI5Orzowbf/B5x/7+D/mrm2f5AwAA)
+
 ## Lois' and Macsen's Spiral (05/24)
 
 <img width="250" alt="spiral" src="https://github.com/evylang/evy/assets/1596871/3230e173-c12b-4a4b-a08b-a96a44a3acfa">
