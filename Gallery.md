@@ -1,6 +1,12 @@
 ## Circles
 
-Question draw 2-4 Circles, use valide [named colours](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color)
+Question draw 2-4 Circles, use valid [named colours](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color).
+
+### Lois
+
+<img width="560" alt="Screenshot 2024-06-27 at 12 50 32 PM" src="https://github.com/evylang/evy/assets/1596871/22dec157-eae7-4c8d-9879-86d36566a13d">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE23MMQqAMAxG4b2nCD1BHDxQSH+rGBsJ6PlFkOLQ4W0fTw0SlE+Irue1LDkldfOgrB5iOR1+g5g46RZqoJm7qG7lAxPz2wAVid1tu1EDaP03xh7SKgL/7d89hL+Gzq4AAAA=)
 
 ### Camh
 
