@@ -2,6 +2,12 @@
 
 Question draw 2-4 Circles, use valid [named colours](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color).
 
+### Mali
+
+<img width="200" alt="Screenshot 2024-07-02 at 9 20 44 AM" src="https://github.com/evylang/evy/assets/1596871/94fa1092-1f99-4457-af4f-9f9643551d15">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE0vOSU0sUlAqKS0qLM3PLE5V4uJKzs/JLwWKFaWmKHHl5pelKhgZKJgacCVnFiXnpCoYGyCU5Bcl5qWnQlWZGihYYFVVmZqTk18OVWWBbhYAtg75Q4IAAAA=)
+
 ### Tom
 
 <img width="200" alt="Screenshot 2024-07-01 at 6 32 45 AM" src="https://github.com/evylang/evy/assets/1596871/2c5e8e46-ec3c-472a-b38c-fe4c9bb763fd">
