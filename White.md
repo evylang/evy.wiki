@@ -5,5 +5,6 @@
 - [Draw 2-4 circles](https://play.evy.dev/#content=H4sIAAAAAAAAE9PXV3ApSixXMFLQVTBRSM4sSs5JLdbj0tdXcM7PzU3MSym2UkjOSU0s0lFIzs/JL9JRyM0vS9WBquQCAFl740M/AAAA)
 - [Print 1,2,3 with sleep](https://play.evy.dev/#content=H4sIAAAAAAAAE9PXVwgoyswrUTDUUTDSUTBWKM8syVAw0DNVKE5Nzs9LKVYoT8wsUUhKLSlPTc3T4yqAKOYqzklNLVAwhPKNuACjYjPgSAAAAA==)
 - [Loops with print](https://play.evy.dev/#content=H4sIAAAAAAAAEyXMQQqDMBBA0f2c4u8LJopIkXqDXiI1gw7YJJiA1y/Y3X+b7xzvnEudWfeQNqXtViln3s7wpWXKaanN4hyDZ/RMnqcnpMgVrOG7gaprTrFiiY+2SzWJMS/0cu12KMaLUYD/DLu7HqoF3023jAXjQS+aosgPrs/ZEJcAAAA=)
-- <details><summary>Loops with circles</summary><img width="200" alt="Screenshot 2024-07-06 at 10 23 15 AM" src="https://github.com/evylang/evy/assets/1596871/8dc7eeb7-3461-43ec-9fe1-06069d1cc319"></details>
+- <details><summary>Loops with circle</summary><img width="200" alt="red dot" src="https://github.com/evylang/evy/assets/1596871/8dc7eeb7-3461-43ec-9fe1-06069d1cc319"></details>
+- <details><summary>Loops with circles</summary><img width="200" alt="4 dots" src="https://github.com/evylang/evy/assets/1596871/b6d69957-fbd6-4029-8763-e769cd321d69"></details>
 
