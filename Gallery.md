@@ -176,7 +176,7 @@ Variations:
 
 <img width="250" alt="gradients" src="https://github.com/evylang/evy/assets/1596871/4943c2fd-3272-48a5-b89d-302737934ef2">
 
-[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE32Q72qEMBDEv/sUw4Ggpa2xvWsh0IeJcTXBmBz543FvXxKllML1yy4MOz92ZnIeGvwLXtiZ0DPGKgBQwUB3b4xlCZddXN1G0F3/I3iSEey1x5lVZMeqmv7FfT6gPYB1XfEFigFREaQzzuOmo8JVeLFSJB/yFaAScYiAkWZPFGD0QlAu+QBnd7NxckHzweVd2HZ3BRF5HsmLqJ3FQPFGZMHwUh5truQl2dg+o+kZ41MyZtODF1beD8Tg9awiLzsqSyH8pvyFXBjHqsfREAYjFtndlI7UVlOysmTNOWxay2d5H3ib1lLR3kATrl7bOOGkgmnqbaQZ9VbXZbSnDHl6Z5lx+NvS5zd7Ai5o6wEAAA==)
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAA42MSw5AMABE9z3FLFsLnfpFJA4jFE3QpMT5qbWIWb55eaMPcGhahG6bLAxJgXu9X+5HzvsC6aCR1aRK8opRQUn1WKs/LZw2kTwg2P4AU4OCwm6DEOPPfjy++u/5CzLsnIG+AAAA)
 
 <img width="250" alt="lines" src="https://github.com/evylang/evy/assets/1596871/a677aca6-3f57-4664-a1a2-e1935300292e">
 
