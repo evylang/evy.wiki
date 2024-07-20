@@ -1,62 +1,3 @@
-## Circles
-
-Question draw 2-4 Circles, use valid [named colours](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color).
-
-### Lola
-
-<img width="200" alt="Screenshot 2024-07-06 at 10 23 15 AM" src="https://github.com/evylang/evy/assets/1596871/f1021c71-0b9b-4178-ab93-f3f018a33822">
-
-[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE0vOSU0sUlAqyMzLVuLiys0vS1UwNVAwNeBKzs/JB0mUFhXkpCpxJWcWJeekKhgaQNQYmyKpScopRagwhSiwQDYkJTW1AGIDVJGRARcAJ2xREHkAAAA=)
-
-
-### Anika
-
-<img width="200" alt="Screenshot 2024-07-05 at 1 54 38 PM" src="https://github.com/evylang/evy/assets/1596871/e3863859-b4e9-44dc-bb72-48a7eb34930b">
-
-[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE2XKMQqAMAwAwL2vCHlBVRRnZz9R04ClsZGofb+Dg4I3HwkHA1wkUEa3aWXoPQzekYoa4J5KRkfJSBga/4zOQ/uOIFyTCp/G8VfHb51D5RLZJrmO9Vtv0l61DoYAAAA=)
-
-### Mali
-
-<img width="200" alt="Screenshot 2024-07-02 at 9 20 44 AM" src="https://github.com/evylang/evy/assets/1596871/94fa1092-1f99-4457-af4f-9f9643551d15">
-
-[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE0vOSU0sUlAqKS0qLM3PLE5V4uJKzs/JLwWKFaWmKHHl5pelKhgZKJgacCVnFiXnpCoYGyCU5Bcl5qWnQlWZGihYYFVVmZqTk18OVWWBbhYAtg75Q4IAAAA=)
-
-### Tom
-
-<img width="200" alt="Screenshot 2024-07-01 at 6 32 45 AM" src="https://github.com/evylang/evy/assets/1596871/2c5e8e46-ec3c-472a-b38c-fe4c9bb763fd">
-
-[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE02QwWrDMBBE7/qKQVCwY+rawZTW0C8JOSiylAhkbVjJafT3RXIpvc2O3u6OVnujGJIp5gvTd5BC2C1oLJTg5rCt0HNM7MJVAMDzifkLDgeMw1CdnIvTRBfQFH/66Ke2xQHN+4ADXIsOxx3lf2RFPvsjOgz9WJ9XepiyIOdaavLE0Lt2rL0BCxMWIWJSnMqs0pmoqFEsztqiEuEVlRCh1JPQ5GNRJ+nVw4TF8MVv8SYhVxdTZopGQnoXTJCQd6P07b5ZK89CWGK40ssqXA1CDWNZ6eSoTt+jdPUiNcHbL1Tu9weWBCeHF0zn/Qc/syf5s3YBAAA=)
-
-### Lois
-
-<img width="200" alt="Screenshot 2024-06-27 at 12 50 32 PM" src="https://github.com/evylang/evy/assets/1596871/22dec157-eae7-4c8d-9879-86d36566a13d">
-
-[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE23MMQqAMAxG4b2nCD1BHDxQSH+rGBsJ6PlFkOLQ4W0fTw0SlE+Irue1LDkldfOgrB5iOR1+g5g46RZqoJm7qG7lAxPz2wAVid1tu1EDaP03xh7SKgL/7d89hL+Gzq4AAAA=)
-
-### Camh
-
-<img width="200" alt="Screenshot 2024-06-27 at 8 59 29 AM" src="https://github.com/evylang/evy/assets/1596871/c63656ab-e275-45e9-ac99-fc11f68f6814">
-
-[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE0vOSU0sUlAKLijKzEt3L0pNzVPiys0vS1UwNVAwNeBKzs/JL1JQSspJTM5W4krOLErOSVUwNoAoMUFWgmICVKERVKExbrMMoUqMTAmYZcoFAP/9KWirAAAA)
-
-### Kathi
-
-<img width="200" alt="Screenshot 2024-06-25 at 12 49 49 PM" src="https://github.com/evylang/evy/assets/1596871/a06fd905-e65e-4988-89a8-2db70f74085b">
-
-[Source](https://play.evy.dev/#content=H4sIAAAAAAAAEz3KSwrAIAwFwH1O8cgJrDTqdSQEKihS6ef6XRTdDqPV8gDn885MpL32AX6PchlT648heMRAWoZWw+bo110QZaqf6gXRrStTE9K6Qh+6gjoIcgAAAA==)
-
-### Jason
-
-<img width="200" alt="Screenshot 2024-06-25 at 12 47 27 PM" src="https://github.com/evylang/evy/assets/1596871/6da466b1-ba45-49df-9b46-2ecea2812fb7">
-
-[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE03MUQ7CIAyA4XdO0XAAsjFJvU6DjdYAjd2Y1zcmQnz//j8XJgPf6KSnvh9ysHcua1EDn9WoeFf1ZNgQttVlsVwY4jWkqXbh1miwGBIghjToGv9o5Zv0enR7dZWdfw0ugNPHZWo1aveJEC5xoO//AwCpGVq5AAAA)
-
-### Julia
-
-<img width="200" alt="3 circles" src="https://github.com/evylang/evy/assets/1596871/6b86113b-35bb-4f59-b63c-950169ec6ed2">
-
-[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE0XKUQqAIAwA0P+dYniCMkddR2wMQV2sELp9P2Lv+6XC0dDVKNye6ACSFjV092W5iRhzc1C1M26EniBlS4VxXeYULecogXCfxf8ld7V3nIMwzEPwAdJTswmAAAAA)
-
 ## Lois' and Macsen's Sweeper (05/24)
 
 <img width="250" alt="spiral" src="https://github.com/evylang/evy/assets/1596871/41f0d910-7a91-4971-917d-8ffe785d54cf">
@@ -181,3 +122,63 @@ Variations:
 <img width="250" alt="lines" src="https://github.com/evylang/evy/assets/1596871/a677aca6-3f57-4664-a1a2-e1935300292e">
 
 [Source](https://play.evy.dev/#content=H4sIAAAAAAAAA22PwQrCMBBE7/mKIae2HprS6qHQj0njti7GpCRBRPHfjQGhB/e0+5jZ2V28S3hFftI4QFte3SgNuURBvsXiAxjjhKDdSuh6gVzG28yrS7SoGG3GddOfFDqlcFR10bQtYgq8UZlu/k7gpvoqih6q8EAmYUdzJ352q2ey/92HIefsTpGz1eYqC0n0yCvjFjj/xbUgdxbiA7v6ne3lAAAA)
+
+## Circles
+
+Question draw 2-4 Circles, use valid [named colours](https://developer.mozilla.org/en-US/docs/Web/CSS/named-color).
+
+### Lola
+
+<img width="200" alt="Screenshot 2024-07-06 at 10 23 15 AM" src="https://github.com/evylang/evy/assets/1596871/f1021c71-0b9b-4178-ab93-f3f018a33822">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE0vOSU0sUlAqyMzLVuLiys0vS1UwNVAwNeBKzs/JB0mUFhXkpCpxJWcWJeekKhgaQNQYmyKpScopRagwhSiwQDYkJTW1AGIDVJGRARcAJ2xREHkAAAA=)
+
+
+### Anika
+
+<img width="200" alt="Screenshot 2024-07-05 at 1 54 38 PM" src="https://github.com/evylang/evy/assets/1596871/e3863859-b4e9-44dc-bb72-48a7eb34930b">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE2XKMQqAMAwAwL2vCHlBVRRnZz9R04ClsZGofb+Dg4I3HwkHA1wkUEa3aWXoPQzekYoa4J5KRkfJSBga/4zOQ/uOIFyTCp/G8VfHb51D5RLZJrmO9Vtv0l61DoYAAAA=)
+
+### Mali
+
+<img width="200" alt="Screenshot 2024-07-02 at 9 20 44 AM" src="https://github.com/evylang/evy/assets/1596871/94fa1092-1f99-4457-af4f-9f9643551d15">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE0vOSU0sUlAqKS0qLM3PLE5V4uJKzs/JLwWKFaWmKHHl5pelKhgZKJgacCVnFiXnpCoYGyCU5Bcl5qWnQlWZGihYYFVVmZqTk18OVWWBbhYAtg75Q4IAAAA=)
+
+### Tom
+
+<img width="200" alt="Screenshot 2024-07-01 at 6 32 45 AM" src="https://github.com/evylang/evy/assets/1596871/2c5e8e46-ec3c-472a-b38c-fe4c9bb763fd">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE02QwWrDMBBE7/qKQVCwY+rawZTW0C8JOSiylAhkbVjJafT3RXIpvc2O3u6OVnujGJIp5gvTd5BC2C1oLJTg5rCt0HNM7MJVAMDzifkLDgeMw1CdnIvTRBfQFH/66Ke2xQHN+4ADXIsOxx3lf2RFPvsjOgz9WJ9XepiyIOdaavLE0Lt2rL0BCxMWIWJSnMqs0pmoqFEsztqiEuEVlRCh1JPQ5GNRJ+nVw4TF8MVv8SYhVxdTZopGQnoXTJCQd6P07b5ZK89CWGK40ssqXA1CDWNZ6eSoTt+jdPUiNcHbL1Tu9weWBCeHF0zn/Qc/syf5s3YBAAA=)
+
+### Lois
+
+<img width="200" alt="Screenshot 2024-06-27 at 12 50 32 PM" src="https://github.com/evylang/evy/assets/1596871/22dec157-eae7-4c8d-9879-86d36566a13d">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE23MMQqAMAxG4b2nCD1BHDxQSH+rGBsJ6PlFkOLQ4W0fTw0SlE+Irue1LDkldfOgrB5iOR1+g5g46RZqoJm7qG7lAxPz2wAVid1tu1EDaP03xh7SKgL/7d89hL+Gzq4AAAA=)
+
+### Camh
+
+<img width="200" alt="Screenshot 2024-06-27 at 8 59 29 AM" src="https://github.com/evylang/evy/assets/1596871/c63656ab-e275-45e9-ac99-fc11f68f6814">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE0vOSU0sUlAKLijKzEt3L0pNzVPiys0vS1UwNVAwNeBKzs/JL1JQSspJTM5W4krOLErOSVUwNoAoMUFWgmICVKERVKExbrMMoUqMTAmYZcoFAP/9KWirAAAA)
+
+### Kathi
+
+<img width="200" alt="Screenshot 2024-06-25 at 12 49 49 PM" src="https://github.com/evylang/evy/assets/1596871/a06fd905-e65e-4988-89a8-2db70f74085b">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAEz3KSwrAIAwFwH1O8cgJrDTqdSQEKihS6ef6XRTdDqPV8gDn885MpL32AX6PchlT648heMRAWoZWw+bo110QZaqf6gXRrStTE9K6Qh+6gjoIcgAAAA==)
+
+### Jason
+
+<img width="200" alt="Screenshot 2024-06-25 at 12 47 27 PM" src="https://github.com/evylang/evy/assets/1596871/6da466b1-ba45-49df-9b46-2ecea2812fb7">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE03MUQ7CIAyA4XdO0XAAsjFJvU6DjdYAjd2Y1zcmQnz//j8XJgPf6KSnvh9ysHcua1EDn9WoeFf1ZNgQttVlsVwY4jWkqXbh1miwGBIghjToGv9o5Zv0enR7dZWdfw0ugNPHZWo1aveJEC5xoO//AwCpGVq5AAAA)
+
+### Julia
+
+<img width="200" alt="3 circles" src="https://github.com/evylang/evy/assets/1596871/6b86113b-35bb-4f59-b63c-950169ec6ed2">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE0XKUQqAIAwA0P+dYniCMkddR2wMQV2sELp9P2Lv+6XC0dDVKNye6ACSFjV092W5iRhzc1C1M26EniBlS4VxXeYULecogXCfxf8ld7V3nIMwzEPwAdJTswmAAAAA)
+
