@@ -1,3 +1,7 @@
+[Send us your Evy Program!](https://docs.google.com/forms/d/e/1FAIpQLSeGSw3Ot3Ha-ElvVbu361MovzroNaGv1fjQq8geS1fs9Kookg/viewform?usp=sf_link)
+
+We'll select some for this Gallery.
+
 ## Lois' and Macsen's Sweeper (05/24)
 
 <img width="250" alt="spiral" src="https://github.com/evylang/evy/assets/1596871/41f0d910-7a91-4971-917d-8ffe785d54cf">
