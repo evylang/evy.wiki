@@ -1,4 +1,4 @@
-[Overview](https://github.com/foxygoat/evy/wiki/) | [About](https://github.com/foxygoat/evy/wiki/About) | [Playground](https://evy.dev/) |  [Gallery](https://github.com/foxygoat/evy/wiki/Gallery)
+[Overview](https://github.com/foxygoat/evy/wiki/) | [About](https://github.com/foxygoat/evy/wiki/About) | [Playground](https://play.evy.dev/) |  [Gallery](https://github.com/foxygoat/evy/wiki/Gallery)
 
 ### Unit 1: Sequential Execution
 
