@@ -1,0 +1,2 @@
+- [Lab 1: Introduction](https://docs.google.com/presentation/d/1M7hFbD_4RpFvdNjG9MIRTGKZVms1eiUaEOPdTb_UqJs/edit#slide=id.g2ed3d532d42_0_0)
+- [Lab 2: while loops](https://docs.google.com/presentation/d/1AvY16iDDPG6UBN1UAWIltSR1qF7IuYOjFASdF5nhGOI/edit#slide=id.g2f0bacae0a8_0_5)
