@@ -2,6 +2,18 @@
 
 We'll select some for this Gallery.
 
+## Hello Evy - by Jim M (08/24)
+
+<img width="250" alt="spiral" src="https://github.com/user-attachments/assets/4026cf0f-06b4-461b-88df-359dc5f3e715">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAA3VSS07DMBTc9xSPrBKg4CRNiyLBDokFl0jTF2rJsSXb/YF6BlasWHAKEOfhAnAE/EndpgIrvzfjGY+fIzhUnLaVRmhVyRftAMyoGVYSotWcaowGHhJMGKgWkjdMrFBO2cJwlmrFEoEAcYXEWkNKCOSkJ9wgM7IDwRUxl59BpVnQiAZ7dkJgUriyEVzDk/u0Q9FHLNOxq7fuqXGtIfp5e/n4/nzupxWy4g9dyhWd6TlknacECuU1OB7ijCRhAT1HXVkug1PIL9KReVG4hIyEKS5hbDZwBmlu6LgWyuuSZIdbdawo3+FBzCgP4uIf8egvMfKZ39zaprMtHkLcKhOt6OLTxnA3cBR0DXFuXfOdqRcZA5Ic5PJt/Hp99+1CpjBwXTslzqKAHZ3L/myyHtZULWWbMroXU6VRnoOquBoqlLTZe237iVMC4+Io2J39f+B2uTk5iUI77P0LwGwUg8ICAAA=)
+
+## <3 <3 - by Julia (08/24)
+
+<img width="250" alt="spiral" src="https://github.com/user-attachments/assets/14ccf7ea-4133-407b-b907-d552ea50a321">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE4WPwQqDMBBE737FnBMMa9ogCP2S4kHSqIGYSKIF/74kUmh76W1n9u3O7hgiLLob4uAng0ZIEGoS1FYAoHNrTg6WtcSlpOLOZogbNGxRyRmzggSpyvhHVY2712+kS1u0fkLq/L6cG4MLEbrUS3gaKKolsQRFvFEsnZCN2hlk/xPkf8Ej36sIHAoMp7cGd+CuqL60QrGEo88q516JpSL4b6sk9N9T5bsXNnsieDABAAA=)
+
 ## Lois' and Macsen's Sweeper (05/24)
 
 <img width="250" alt="spiral" src="https://github.com/evylang/evy/assets/1596871/41f0d910-7a91-4971-917d-8ffe785d54cf">
