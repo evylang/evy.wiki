@@ -29,7 +29,7 @@ We'll select some for this Gallery.
 ## Grey hair (03/24)
 Duana's idea, Julia's execution:
 
-<img width="250" alt="Graying hair exponentially and linearly" src="https://github.com/evylang/evy/assets/1596871/1919b136-a74f-4c8d-8357-c9072f9f24ef">
+<img width="25" alt="Graying hair exponentially and linearly" src="https://github.com/evylang/evy/assets/1596871/1919b136-a74f-4c8d-8357-c9072f9f24ef">
 
 Linear (left) versus exponential (right) hair greying over time
 
