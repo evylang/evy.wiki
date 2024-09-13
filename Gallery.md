@@ -194,7 +194,7 @@ Question draw 2-4 Circles, use valid [named colours](https://developer.mozilla.o
 
 ### Julia
 
-<img width="200" alt="3 circles" src="https://github.com/evylang/evy/assets/1596871/6b86113b-35bb-4f59-b63c-950169ec6ed2">
+<img width="100" alt="3 circles" src="https://github.com/evylang/evy/assets/1596871/6b86113b-35bb-4f59-b63c-950169ec6ed2">
 
 [Source](https://play.evy.dev/#content=H4sIAAAAAAAAE0XKUQqAIAwA0P+dYniCMkddR2wMQV2sELp9P2Lv+6XC0dDVKNye6ACSFjV092W5iRhzc1C1M26EniBlS4VxXeYULecogXCfxf8ld7V3nIMwzEPwAdJTswmAAAAA)
 
