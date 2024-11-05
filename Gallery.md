@@ -2,6 +2,14 @@
 
 We'll select some for this Gallery.
 
+## Sine derivative intuition (11/24)
+
+Duana's idea, Julia's execution
+
+<img width="250" alt="sine derivative intuition" src="https://github.com/user-attachments/assets/26b3f4cb-27f9-45dd-94fa-d645b6a9372f">
+
+[Source](https://play.evy.dev/#source=https://gist.githubusercontent.com/juliaogris/4802be4a9173dc1406725d8cee1c3630/raw/2eb9d769e5c781d42a9cd2b45c9476de8e3abb97/sin-derivative.evy)
+
 ## Unit Circle / Sine intuition by Duana (11/24)
 
 <img width="250" alt="unit circle animation" src="https://github.com/user-attachments/assets/0a4c0741-6e02-4396-8d1e-477513d07f50">
