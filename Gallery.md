@@ -2,6 +2,12 @@
 
 We'll select some for this Gallery.
 
+## Unit Circle / Sine intuition by Duana (11/24)
+
+<img width="250" alt="unit circle animation" src="https://github.com/user-attachments/assets/0a4c0741-6e02-4396-8d1e-477513d07f50">
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAE3VU23LaMBB991ds/ZQ00yIISVpmkl/xKPYCmgiJkeWA2+m/d3VFIgkDg/d2vHv20vSoLJruDJtneGBNFGcnPrGmMXwQ0+ikFUmLBZwQRsuNBU5ftZMIDAbcGcSxif/OmzlfrgYQqjfIRwS7xxjwOpMgRjhwNadYOKKBEXuthgTTkaoLKof4i95/5BMhkbDlcsRmq5WFv6P4g5s1cCl2atOGAlp4pXdKoXDTHsQwSGz/Nc3O8OO+O3faiJ1QDmfJonIulKsVpSAtj6SkMCfUCCk2FJyAeu0ZWHq6Wq2oanHgFlvYoR2h51LiAI8MrDhQ4TyVffFsgD69RG4a/3iU2nb8TAx7UWzBE+EF9zFoJ6O8iATkHxKvz3CTHu/gE2YXlMmtj3Ct5srnbnWXpBR9G2A9C3EovsONqzV63hJ+GibvOteuI5H70XUOsCcx2D2wn/deOuh3zFhXnsTpYPgJemGIocCUlnoy0L5K3r+1XrUVUkKrtMIgB++YTQ3kdCMpyzQevsJ1E0UcxFySg8GhMtcZX2AmLNy+ro9vSQbKnRr7ruVkBY2Gz9WPWJqB1NYXuH9keRb8rHi/xHY9F4RP6cKg7YVqV9Cn9UTaaJR9vEtDn8KghVV8hm9hFL19O6m+GNb4upBM1riX1KT6HJhbu0zOkmXZW5cMWGmF9TqXY0X/NlauBdBvqFHWlY2kOnAZW2/xbKFlRX5PKTSYloXpEUrLDzJdsVG1Y6OmQ2DQmeKxCPfMaSM9uQXU6HR/XhwtudFJ++EoJYeMT/tsJsxjcAmec3A+f3d056+3tYyIgF9Elecg15gzjUGprJRflfC1c3aoMy/K9mctXGt3ywruL1fMcZ72JfMfrmZeo4VbIypiRb+juGohnD3EnIPrvQlr4u6GC/sP3sKZqVQHAAA)
+
 ## Hello Evy - by Jim M (08/24)
 
 <img width="250" alt="spiral" src="https://github.com/user-attachments/assets/4026cf0f-06b4-461b-88df-359dc5f3e715">
