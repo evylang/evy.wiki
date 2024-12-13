@@ -2,6 +2,12 @@
 
 We'll select some for this Gallery.
 
+## Menger Sponge, iteration on Nadia (12/24)
+
+![menger3](https://github.com/user-attachments/assets/61f0c0c4-b42b-4a40-bf59-7dc2a0272af1)
+
+[Source](https://play.evy.dev/#content=H4sIAAAAAAAAA31QywrDIBC8+xWDx0IxEughkI+xZtMKRovRmvx9UUKa9NA97GOY3Z1d7a0P4PlpInGmLakAfreJOGNjchpDUBmW3mTnzqUJuXgGAGbccPQ9mgoVCxRTcLUkN7CajD5gQdcjKPcgZMimQXvJe1MhrP8IxSb/JixYT2AgHZHxZZalx3g44CqRRcuqLCGgnJlUNN6xsn67Zdcgcav9p5/8DCwyRVvR2RK9IOvwD5HfZJVVAQAA)
+
 ## Sine derivative intuition (11/24)
 
 Duana's idea, Julia's execution
