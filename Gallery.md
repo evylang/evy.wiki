@@ -2,6 +2,12 @@
 
 We'll select some for this Gallery.
 
+## Newton's Method, inspired by Jeannie Ta (2/25)
+
+<img width="250" alt="menger sponge animation" src="https://github.com/user-attachments/assets/6d19307f-d742-49ba-b45a-1daa9263d58b">
+
+[Source](https://play.evy.dev/#source=https://gist.githubusercontent.com/juliaogris/628d08c39d2710b04ce2fe0b17e7827f/raw/newton.evy)
+
 ## Menger Sponge, iteration on Nadia (12/24)
 
 <img width="250" alt="menger sponge animation" src="https://github.com/user-attachments/assets/61f0c0c4-b42b-4a40-bf59-7dc2a0272af1">
