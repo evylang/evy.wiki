@@ -4,7 +4,7 @@ We'll select some for this Gallery.
 
 ## Newton's Method, inspired by Jeannie Ta (2/25)
 
-<img width="250" alt="menger sponge animation" src="https://github.com/user-attachments/assets/6d19307f-d742-49ba-b45a-1daa9263d58b">
+<img width="250" alt="menger sponge animation" src="https://github.com/user-attachments/assets/a5a49933-4d60-4fea-aa11-9f8de770618d">
 
 [Source](https://play.evy.dev/#source=https://gist.githubusercontent.com/juliaogris/628d08c39d2710b04ce2fe0b17e7827f/raw/newton.evy)
 
